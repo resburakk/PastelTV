@@ -1,17 +1,17 @@
 # Robot raporu
 
-Son çalışma: 21.12.2026 08:11 (Türkiye)
+Son çalışma: 21.12.2026 08:12 (Türkiye)
 
-**164 kanal yayınlandı.**
+**159 kanal yayınlandı.**
 
-- Çalışan yayın: 170
-- Telefonda denenecek (bölge engeli olabilir): 10
+- Çalışan yayın: 169
+- Telefonda denenecek (bölge engeli olabilir): 8
 - Ölü yayın: 3
 
 ## Kaynaklar
-- **iptv-org**: 179 yayın, tamam
+- **iptv-org**: 176 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
 
 Yeni gelen: -
 
-Çıkan: Altyn Asyr, ARKADAG, Ashgabat, Miras, Türkmen Owazy, Türkmen Sporty, Türkmenistan, Yaslyk
+Çıkan: Aras TV, FX, FB TV, Cartoon Network, Disney Jr.
