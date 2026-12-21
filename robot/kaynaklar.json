@@ -12,7 +12,7 @@
       "ad": "Free-TV",
       "tur": "m3u",
       "adres": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-      "grup_filtresi": "turk|türk",
+      "grup_filtresi": "^(turkey|turkiye|türkiye)$",
       "acik": true
     },
     {
