@@ -26,6 +26,6 @@
   ],
   "istenmeyen_kanallar": [
     "bein", "digit[uü]rk", "exxen", "s ?sport", "tivibu ?spor", "blutv", "netflix",
-    "hbo", "disney\\+", "sinema ?tv", "smart ?spor", "xxx", "adult"
+    "hbo", "disney", "cartoon ?network", "^fx\\b", "sinema ?tv", "smart ?spor", "xxx", "adult"
   ]
 }
