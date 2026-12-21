@@ -1,0 +1,35 @@
+name: Kanal listesini güncelle
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["robot/**"]
+permissions:
+  contents: write
+concurrency:
+  group: liste
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bul, test et, öğren
+        id: robot
+        run: python robot/guncelle.py
+      - name: Yayınla
+        if: always()
+        run: |
+          cat yayin/RAPOR.md >> "$GITHUB_STEP_SUMMARY" || true
+          git config user.name "liste-robotu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yayin
+          git diff --cached --quiet && exit 0
+          git commit -m "Kanal listesi güncellendi"
+          git pull --rebase
+          git push

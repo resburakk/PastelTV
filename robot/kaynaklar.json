@@ -1,0 +1,31 @@
+{
+  "ayarlar": {
+    "ulke": "TR",
+    "es_zamanli_test": 24,
+    "zaman_asimi_sn": 10,
+    "kac_kez_olurse_cikar": 3,
+    "kanal_basina_en_fazla_yedek": 5
+  },
+  "kaynaklar": [
+    { "ad": "iptv-org", "tur": "iptv-org", "acik": true },
+    {
+      "ad": "Free-TV",
+      "tur": "m3u",
+      "adres": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "grup_filtresi": "turk|türk",
+      "acik": true
+    },
+    {
+      "ad": "Örnek: bir kanalın kendi canlı yayın sayfası",
+      "tur": "sayfa",
+      "adres": "https://ornek-kanal.example/canli-yayin",
+      "kanal": "Örnek Kanal",
+      "grup": "Genel",
+      "acik": false
+    }
+  ],
+  "istenmeyen_kanallar": [
+    "bein", "digit[uü]rk", "exxen", "s ?sport", "tivibu ?spor", "blutv", "netflix",
+    "hbo", "disney\\+", "sinema ?tv", "smart ?spor", "xxx", "adult"
+  ]
+}
