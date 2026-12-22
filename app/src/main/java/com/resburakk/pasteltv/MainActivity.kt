@@ -76,6 +76,22 @@ import java.util.Locale
 
 private const val HEPSI = "Hepsi"
 private const val FAVORI = "Favoriler"
+private const val IPTV_ORG = "https://iptv-org.github.io/iptv/"
+
+/** Herkese açık yayınları toplayan, GitHub'da yayınlanan hazır listeler. */
+private val hazirListeler = listOf(
+    "Türkçe kanallar (tüm ülkeler)" to IPTV_ORG + "languages/tur.m3u",
+    "Azerbaycan" to IPTV_ORG + "countries/az.m3u",
+    "Almanya" to IPTV_ORG + "countries/de.m3u",
+    "Birleşik Krallık" to IPTV_ORG + "countries/uk.m3u",
+    "ABD" to IPTV_ORG + "countries/us.m3u",
+    "Dünya haberleri" to IPTV_ORG + "categories/news.m3u",
+    "Belgesel" to IPTV_ORG + "categories/documentary.m3u",
+    "Müzik" to IPTV_ORG + "categories/music.m3u",
+    "Çocuk" to IPTV_ORG + "categories/kids.m3u",
+    "Free-TV (dünya, ücretsiz kanallar)" to "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+)
+
 private val paleti = listOf(0xFFCDB9F2, 0xFFF7C6D0, 0xFFBFE3D0, 0xFFFFDDB8, 0xFFBBD9F5, 0xFFF3E6A8).map { Color(it) }
 
 class Model(app: Application) : AndroidViewModel(app) {
@@ -329,6 +345,20 @@ private fun Ayarlar(m: Model, kapat: () -> Unit) {
                     ) { Text("Linki ekle") }
                     TextButton(onClick = { dosyaSec.launch(arrayOf("*/*")) }) { Text("Dosya seç") }
                 }
+                Text("Hazır listeler (GitHub)", style = MaterialTheme.typography.titleSmall)
+                Text(
+                    "Herkese açık yayınlardan derlenen listeler. Bazı kanallar Türkiye'den açılmayabilir.",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+                val ekli = m.listeler.mapNotNull { it.adres }.toSet()
+                hazirListeler.forEach { (ad, url) ->
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(ad, Modifier.weight(1f))
+                        if (url in ekli) Text("Ekli", style = MaterialTheme.typography.bodySmall)
+                        else TextButton(onClick = { m.listeEkle(ad, url); kapat() }) { Text("Ekle") }
+                    }
+                }
+                if (m.listeler.isNotEmpty()) Text("Eklediğin listeler", style = MaterialTheme.typography.titleSmall)
                 m.listeler.forEach { l ->
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(l.ad, Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
