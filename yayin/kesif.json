@@ -1,0 +1,1123 @@
+{
+"AMCTV.tr": {
+"linkler": [
+[
+"https://amchls.wns.live/hls/stream.m3u8",
+"https://amc.wns.live/"
+]
+],
+"site": "https://amc.wns.live/",
+"son": 1797939460
+},
+"ASFTV.tr": {
+"linkler": [],
+"site": "https://asftv.com.tr/",
+"son": 1797939460
+},
+"ATVAvrupa.tr": {
+"linkler": [],
+"site": "https://www.atvavrupa.tv/",
+"son": 1797939460
+},
+"ATurk.tr": {
+"linkler": [],
+"site": "https://www.aturk.tv/",
+"son": 1797939460
+},
+"AhiTV.tr": {
+"linkler": [],
+"site": "https://www.ahitv.com.tr/",
+"son": 1797939460
+},
+"AkitTV.tr": {
+"linkler": [],
+"site": "https://www.akittv.com.tr/",
+"son": 1797939460
+},
+"AlQanat9.tr": {
+"linkler": [],
+"site": "https://alqanat9.com/",
+"son": 1797939460
+},
+"AlanyaPostaTV.tr": {
+"linkler": [
+[
+"https://postatv.cdn-yayin.tr/postatv/index.m3u8?_=1",
+"https://www.alanyapostatv.com/canli-yayin/"
+],
+[
+"https://postatv.cdn-yayin.tr/postatv/index.m3u8",
+"https://www.alanyapostatv.com/canli-yayin/"
+],
+[
+"https://win4.yayin.com.tr/postatv/postatv/playlist.m3u8",
+"https://www.alanyapostatv.com/canli-yayin/"
+]
+],
+"site": "https://www.alanyapostatv.com/",
+"son": 1797939460
+},
+"AnadoluAgency.tr": {
+"linkler": [],
+"site": "http://www.aa.com.tr/",
+"son": 1797939460
+},
+"BEATV.tr": {
+"linkler": [],
+"site": "https://beykenttv.com.tr/",
+"son": 1797939460
+},
+"BFZTurk.tr": {
+"linkler": [],
+"site": "https://bfzturk.com/",
+"son": 1797939460
+},
+"BartinTV.tr": {
+"linkler": [],
+"site": "http://bartintv.com.tr/sayfa/kurumsal/canli-yayin-btv",
+"son": 1797939460
+},
+"BaskaTV.tr": {
+"linkler": [],
+"site": "https://baskatv.blogspot.com/",
+"son": 1797939460
+},
+"BeykentTV.tr": {
+"linkler": [],
+"site": "https://www.beykenttv.com.tr/",
+"son": 1797939460
+},
+"BitlisTV.tr": {
+"linkler": [],
+"site": "https://bitlistv.com.tr/",
+"son": 1797939460
+},
+"BodrumBelediyesiWebTV.tr": {
+"linkler": [],
+"site": "https://bodrumbelediyesi.tv/",
+"son": 1797939460
+},
+"BursaTV.tr": {
+"linkler": [],
+"site": "https://www.bursatv.com.tr/",
+"son": 1797939460
+},
+"CBeebies.tr": {
+"linkler": [],
+"site": "https://www.bbcturkiye.com/kanallar/cbeebies",
+"son": 1797939460
+},
+"CGTNDocumentary.tr": {
+"linkler": [],
+"site": "https://puhutv.com/cgtn-documentary-canli-yayin-detay",
+"son": 1797939460
+},
+"CanTV.tr": {
+"linkler": [],
+"site": "https://cantv.tv/",
+"son": 1797939460
+},
+"CekmekoyTV.tr": {
+"linkler": [],
+"site": "https://www.cekmekoy.bel.tr/web-tv",
+"son": 1797939460
+},
+"CemTV.tr": {
+"linkler": [],
+"site": "http://www.cemtv.com.tr/",
+"son": 1797939460
+},
+"CocukSmart.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"CosmoEN.tr": {
+"linkler": [
+[
+"https://vod-adaptive-ak.vimeocdn.com/exp=1797943086~acl=%2Fc5e1b60e-5a05-43f3-8485-ec4034bc9649%2Fpsid%3De70228364c1a280be7fa4cfaf03d11fafb8210bf1797939486%2F%2A~hmac=1efd489987c05fe0455b701add476018336871a6fff1778c8bcdcbca580bacfb/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=e70228364c1a280be7fa4cfaf03d11fafb8210bf1797939486/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
+"https://player.vimeo.com/video/1174687796?color&autopause=0&loop=1&muted=0&title=0&portrait=0&byline=0&h=6592483f70#t="
+],
+[
+"https://vod-adaptive-ak.vimeocdn.com/exp=1797943086~acl=%2Fc5e1b60e-5a05-43f3-8485-ec4034bc9649%2Fpsid%3De70228364c1a280be7fa4cfaf03d11fafb8210bf1797939486%2F%2A~hmac=1efd489987c05fe0455b701add476018336871a6fff1778c8bcdcbca580bacfb/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=e70228364c1a280be7fa4cfaf03d11fafb8210bf1797939486/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=av1-hevc-opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
+"https://player.vimeo.com/video/1174687796?color&autopause=0&loop=1&muted=0&title=0&portrait=0&byline=0&h=6592483f70#t="
+],
+[
+"https://skyfire.vimeocdn.com/1797943086-0x3b66dc31c3351c3d1d9ca3b63c25a70e3145f480/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=e70228364c1a280be7fa4cfaf03d11fafb8210bf1797939486/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=av1-hevc-opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
+"https://player.vimeo.com/video/1174687796?color&autopause=0&loop=1&muted=0&title=0&portrait=0&byline=0&h=6592483f70#t="
+]
+],
+"site": "https://cosmobluemedia.com/cosmo-en/",
+"son": 1797939460
+},
+"DRTDenizli.tr": {
+"linkler": [],
+"site": "https://www.drttv.com.tr/",
+"son": 1797939460
+},
+"DaawahTV.tr": {
+"linkler": [],
+"site": "http://www.daawah.tv/",
+"son": 1797939460
+},
+"DehaTV.tr": {
+"linkler": [],
+"site": "https://kentdeha.com.tr/",
+"son": 1797939460
+},
+"DimTV.tr": {
+"linkler": [],
+"site": "https://dimtv.tv/",
+"son": 1797939460
+},
+"DiscoveryChannel.tr": {
+"linkler": [],
+"site": "http://www.discoverychannel.com.tr/",
+"son": 1797939460
+},
+"DiziSmartMax.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"EMAX.tr": {
+"linkler": [],
+"site": "https://www.emaxtv.com.tr",
+"son": 1797939460
+},
+"ETV.tr": {
+"linkler": [],
+"site": "https://www.edirnetv.com/",
+"son": 1797939460
+},
+"EgemTVUsak.tr": {
+"linkler": [],
+"site": "https://www.usakegemtv.com.tr/",
+"son": 1797939460
+},
+"ElmasTV.tr": {
+"linkler": [
+[
+"https://edge.taksimbilisim.com/elmastv/bant1/playlist.m3u8",
+"https://player.socialsmart.tv/elmastv/"
+]
+],
+"site": "https://www.elmas67.com/",
+"son": 1797939460
+},
+"ErzurumWebTV.tr": {
+"linkler": [],
+"site": "https://erzurumwebtv.com/",
+"son": 1797939460
+},
+"Euro90Channel.tr": {
+"linkler": [],
+"site": "https://euro90tv.com/",
+"son": 1797939460
+},
+"EvaTV.tr": {
+"linkler": [],
+"site": "https://www.evatv.com.tr/",
+"son": 1797939460
+},
+"FMTV.tr": {
+"linkler": [],
+"site": "https://www.fmtelevizyonu.com/",
+"son": 1797939460
+},
+"FlashTV.tr": {
+"linkler": [],
+"site": "https://flashtv.com.tr/",
+"son": 1797939460
+},
+"GEM24B.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMAZ.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMAcademy.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMArabia.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMBollywood.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMClassic.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMComedy.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMCrypto.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMDrama.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMDramaPlus.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMEntertainment.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMFilm.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMFit.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMFood.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMJunior.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMKids.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMLatino.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMLife.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMMifa.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMMifaPlus.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMModernEconomy.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMNature.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMOnyx.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMPixel.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMProperty.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMRiver.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMRiverPlus.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMRubix.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMRubixPlus.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMSeries.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMSeriesPlus.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMTV.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMTVPlus.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GEMTravel.tr": {
+"linkler": [],
+"site": "https://www.gemgroup.tv/",
+"son": 1797939460
+},
+"GRT.tr": {
+"linkler": [],
+"site": "https://www.grt.com.tr/",
+"son": 1797939460
+},
+"GZT.tr": {
+"linkler": [
+[
+"https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8",
+"https://www.gzt.com/canli-yayin"
+]
+],
+"site": "https://www.gzt.com/",
+"son": 1797939460
+},
+"GaziantepOlayTV.tr": {
+"linkler": [],
+"site": "https://www.olaymedya.com/",
+"son": 1797939460
+},
+"Go2Travel.tr": {
+"linkler": [],
+"site": "https://go2travel.tv/live/#/?playlistId=0&videoId=0",
+"son": 1797939460
+},
+"GoncaTV.tr": {
+"linkler": [],
+"site": "http://www.goncatv.com.tr/",
+"son": 1797939460
+},
+"GozdeTV.tr": {
+"linkler": [],
+"site": "https://www.gozdetv.com.tr/canli-tv",
+"son": 1797939460
+},
+"GuneyTVTarsus.tr": {
+"linkler": [],
+"site": "https://www.guneytv.com.tr/",
+"son": 1797939460
+},
+"Habitat.tr": {
+"linkler": [],
+"site": "http://habitattv.com.tr/",
+"son": 1797939460
+},
+"HalabTodayTV.tr": {
+"linkler": [
+[
+"https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
+"https://halabtodaytv.net/livestreaming"
+]
+],
+"site": "https://halabtodaytv.net/",
+"son": 1797939460
+},
+"KabloInfo.tr": {
+"linkler": [],
+"site": "https://www.turksatkablo.com.tr/",
+"son": 1797939460
+},
+"KadirgaTV.tr": {
+"linkler": [],
+"site": "https://www.kadirga.com.tr/",
+"son": 1797939460
+},
+"Kanal1.tr": {
+"linkler": [],
+"site": "https://www.kanal1.com.tr/",
+"son": 1797939460
+},
+"Kanal19.tr": {
+"linkler": [],
+"site": "https://www.kanal19tv.com/",
+"son": 1797939460
+},
+"Kanal3.tr": {
+"linkler": [
+[
+"https://canli.yayinsistemi.com/platform-70c50f9dd3d187b80d2204122c9cafb39c7b5e4d4ba7177f/index.m3u8",
+"https://yayinsistemi.com/embed.php?camera=kanal-3-tv-canli-yayin"
+]
+],
+"site": "http://kanal3.com.tr/",
+"son": 1797939460
+},
+"Kanal33.tr": {
+"linkler": [],
+"site": "http://www.kanal33.com.tr/",
+"son": 1797939460
+},
+"Kanal34.tr": {
+"linkler": [],
+"site": "https://kanal34.tv/",
+"son": 1797939460
+},
+"Kanal38.tr": {
+"linkler": [],
+"site": "https://www.kanal38.com.tr/",
+"son": 1797939460
+},
+"Kanal42.tr": {
+"linkler": [],
+"site": "https://www.kanal42haber.com/",
+"son": 1797939460
+},
+"Kanal5.tr": {
+"linkler": [],
+"site": "http://kanal5.com.tr/",
+"son": 1797939460
+},
+"Kanal56.tr": {
+"linkler": [],
+"site": "https://kanal56.net/canli-yayin/",
+"son": 1797939460
+},
+"KanalAvrupa.tr": {
+"linkler": [
+[
+"https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8",
+"https://www.kanal7.com/canli-yayin-iframe.php"
+],
+[
+"https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
+"https://www.kanal7.com/canli-yayin-iframe.php"
+],
+[
+"https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3",
+"https://www.kanal7.com/canli-yayin-iframe.php"
+]
+],
+"site": "https://www.kanal7.com/",
+"son": 1797939460
+},
+"KanalB.tr": {
+"linkler": [
+[
+"https://canli.kanalb.tr/hls/kanalb/index.m3u8",
+"https://www.kanalb.com.tr/"
+]
+],
+"site": "http://www.kanalb.com.tr/",
+"son": 1797939460
+},
+"KanalS.tr": {
+"linkler": [],
+"site": "https://www.kanals.com.tr/",
+"son": 1797939460
+},
+"KanalTurk.tr": {
+"linkler": [],
+"site": "http://www.kanalturk.com.tr/",
+"son": 1797939460
+},
+"KanalUrfa.tr": {
+"linkler": [
+[
+"https://edge.taksimbilisim.com/kanalurfa/bant1/playlist.m3u8",
+"https://player.taksimbilisim.com/kanalurfa"
+]
+],
+"site": "https://kanalurfa.com/",
+"son": 1797939460
+},
+"KanalZ.tr": {
+"linkler": [],
+"site": "https://www.kanalz.com.tr/",
+"son": 1797939460
+},
+"KardelenTV.tr": {
+"linkler": [
+[
+"https://edge.taksimbilisim.com/kardelentv/bant1/playlist.m3u8",
+"https://player.socialsmart.tv/kardelentv/?autoplay=1"
+]
+],
+"site": "http://kardelentv.com.tr/",
+"son": 1797939460
+},
+"KonTV.tr": {
+"linkler": [
+[
+"https://canli.kontv.com.tr/live/kontv.m3u8",
+"https://kontv.tr/canli.html"
+]
+],
+"site": "http://www.kontv.com.tr/",
+"son": 1797939460
+},
+"KoyTV.tr": {
+"linkler": [],
+"site": "https://www.koytv.tv/",
+"son": 1797939460
+},
+"KozaTV.tr": {
+"linkler": [],
+"site": "https://kozatv.com.tr/",
+"son": 1797939460
+},
+"KralTV.tr": {
+"linkler": [],
+"site": "http://www.kraltv.com.tr/",
+"son": 1797939460
+},
+"KudusTV.tr": {
+"linkler": [
+[
+"https://yayin3.haber100.com/kudustvapp/kudustv/playlist.m3u8",
+"https://www.kudustv.com.tr/canli-yayin"
+]
+],
+"site": "https://www.kudustv.com.tr/",
+"son": 1797939460
+},
+"LiderHaber.tr": {
+"linkler": [],
+"site": "https://liderhaber.com.tr/",
+"son": 1797939460
+},
+"MPLTV.tr": {
+"linkler": [],
+"site": "https://mpltv.tv/",
+"son": 1797939460
+},
+"MalatyaVuslatTV.tr": {
+"linkler": [],
+"site": "https://www.malatyavuslattv.com/",
+"son": 1797939460
+},
+"ManisaTV.tr": {
+"linkler": [],
+"site": "https://www.manisatv.com.tr/",
+"son": 1797939460
+},
+"MedyaEvimTV.tr": {
+"linkler": [],
+"site": "https://www.socialcreator.com/medyaevimtv",
+"son": 1797939460
+},
+"MedyaHaber.tr": {
+"linkler": [],
+"site": "https://www.medyahaber.info/",
+"son": 1797939460
+},
+"MeteorolojiTV.tr": {
+"linkler": [],
+"site": "https://mgm.gov.tr/eng/forecast-5days.aspx",
+"son": 1797939460
+},
+"MilyonTV.tr": {
+"linkler": [],
+"site": "https://www.milyontv.com/",
+"son": 1797939460
+},
+"MovieSmartClassic.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"MovieSmartPremium.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"MovieSmartPremium2.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"MovieSmartTurk.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"NTRTV.tr": {
+"linkler": [],
+"site": "https://ntrtv.com.tr/",
+"son": 1797939460
+},
+"NationalGeographic.tr": {
+"linkler": [],
+"site": "http://www.natgeotv.com/tr",
+"son": 1797939460
+},
+"NationalGeographicWild.tr": {
+"linkler": [],
+"site": "http://natgeotv.com/tr/wild",
+"son": 1797939460
+},
+"NickJr.tr": {
+"linkler": [],
+"site": "http://www.nickjr.com/",
+"son": 1797939460
+},
+"Nickelodeon.tr": {
+"linkler": [],
+"site": "http://www.nickelodeon.com.tr/",
+"son": 1797939460
+},
+"Nicktoons.tr": {
+"linkler": [],
+"site": "http://nicktoons.nick.com/",
+"son": 1797939460
+},
+"NoraTV.tr": {
+"linkler": [],
+"site": "https://noratelevizyonu.com/",
+"son": 1797939460
+},
+"Number1Turk.tr": {
+"linkler": [],
+"site": "https://www.numberone.com.tr/",
+"son": 1797939460
+},
+"NurTV.tr": {
+"linkler": [],
+"site": "https://www.nurtv.tv/",
+"son": 1797939460
+},
+"OnMedyaTV.tr": {
+"linkler": [
+[
+"https://bradmax.com/client/embed-player/7b4ed82f60f9732ad08043a9bfe607e920ce448f_13919?mediaUrl=https%3A%2F%2Fonmedyalive.metmarbilisim.com%2Fhls%2Fmtv%2Flive.m3u8",
+"https://www.onmedya.com.tr/"
+]
+],
+"site": "http://www.onmedya.com.tr/",
+"son": 1797939460
+},
+"OncuTV.tr": {
+"linkler": [],
+"site": "https://www.oncurtv.com/",
+"son": 1797939460
+},
+"PamukkaleTV.tr": {
+"linkler": [],
+"site": "http://pamukkaletv.com/",
+"son": 1797939460
+},
+"PowerPlus.tr": {
+"linkler": [],
+"site": "https://www.powerapp.com.tr/powerplus/",
+"son": 1797939460
+},
+"PowerTurkEnIyiler.tr": {
+"linkler": [],
+"site": "https://www.powerapp.com.tr/radios/powerturkbestof/",
+"son": 1797939460
+},
+"QafTV.tr": {
+"linkler": [],
+"site": "https://www.qaf.tv/",
+"son": 1797939460
+},
+"RehberTV.tr": {
+"linkler": [],
+"site": "https://www.rehbertv.com.tr/",
+"son": 1797939460
+},
+"RumeliTV.tr": {
+"linkler": [
+[
+"https://rumelitv-live.ercdn.net/rumelitv/rumelitv.m3u8",
+"https://rumelitv.com.tr/canli-izle/"
+]
+],
+"site": "http://www.rumelitv.com.tr/",
+"son": 1797939460
+},
+"SalamTV.tr": {
+"linkler": [],
+"site": "https://salammedia61.com/",
+"son": 1797939460
+},
+"SariyerTV.tr": {
+"linkler": [],
+"site": "http://sariyer.tv.tr/",
+"son": 1797939460
+},
+"ShowMax.tr": {
+"linkler": [
+[
+"https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1797946724&st=ELMrl5D6WMXlV3b0bOQ_GA&tv=1",
+"http://www.showmax.com.tr/canli-yayin"
+]
+],
+"site": "http://www.showmax.com.tr/",
+"son": 1797939460
+},
+"Sinema1001.tr": {
+"linkler": [],
+"site": "http://1001.sinematv.com.tr/",
+"son": 1797939460
+},
+"Sinema1002.tr": {
+"linkler": [],
+"site": "http://1002.sinematv.com.tr/",
+"son": 1797939460
+},
+"Sinema2.tr": {
+"linkler": [],
+"site": "http://sinematv2.com.tr/",
+"son": 1797939460
+},
+"SinemaAile.tr": {
+"linkler": [],
+"site": "http://sinematvaile.com.tr/",
+"son": 1797939460
+},
+"SinemaAile2.tr": {
+"linkler": [],
+"site": "http://aile2.sinematv.com.tr/",
+"son": 1797939460
+},
+"SinemaAksiyon.tr": {
+"linkler": [],
+"site": "http://aksiyon.sinematv.com.tr/",
+"son": 1797939460
+},
+"SinemaAksiyon2.tr": {
+"linkler": [],
+"site": "http://aksiyon2.sinematv.com.tr/",
+"son": 1797939460
+},
+"SinemaKomedi.tr": {
+"linkler": [],
+"site": "http://komedi.sinematv.com.tr/",
+"son": 1797939460
+},
+"SinemaKomedi2.tr": {
+"linkler": [],
+"site": "http://komedi2.sinematv.com.tr/",
+"son": 1797939460
+},
+"SinemaYerli.tr": {
+"linkler": [],
+"site": "http://yerli.sinematv.com.tr/",
+"son": 1797939460
+},
+"SinemaYerli2.tr": {
+"linkler": [],
+"site": "http://yerli2.sinematv.com.tr/",
+"son": 1797939460
+},
+"SporSmart.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"SporSmart2.tr": {
+"linkler": [],
+"site": "https://www.dsmart.com.tr/",
+"son": 1797939460
+},
+"SportsTV.tr": {
+"linkler": [],
+"site": "http://www.sportstv.com.tr/",
+"son": 1797939460
+},
+"TAYTV.tr": {
+"linkler": [],
+"site": "https://www.tjk.org/",
+"son": 1797939460
+},
+"TGRT.tr": {
+"linkler": [
+[
+"https://canli.tgrthaber.com/tgrt.m3u8",
+"https://www.tgrthaber.com/canli-yayin"
+]
+],
+"site": "https://www.tgrt.com.tr/",
+"son": 1797939460
+},
+"TGRTBelgesel.tr": {
+"linkler": [],
+"site": "https://www.tgrtbelgesel.com.tr/",
+"son": 1797939460
+},
+"TGRTEurope.tr": {
+"linkler": [],
+"site": "https://www.tgrteu.com/canliyayin/tgrteu.html",
+"son": 1797939460
+},
+"TLC.tr": {
+"linkler": [
+[
+"https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=S3E2ODZOcG1BM2NMU3JZdVpsZGlIL25PTmR1Mmt5TC9jQ0JlUG9aQzlVYz0=",
+"https://www.tlctv.com.tr/canli-izle"
+]
+],
+"site": "https://www.tlctv.com.tr/",
+"son": 1797939460
+},
+"TMB.tr": {
+"linkler": [],
+"site": "https://www.tmb.tv/",
+"son": 1797939460
+},
+"TR35.tr": {
+"linkler": [],
+"site": "https://tr35.com.tr/",
+"son": 1797939460
+},
+"TRT4K.tr": {
+"linkler": [],
+"site": "http://www.trt.net.tr/",
+"son": 1797939460
+},
+"TRTCocukPlus8.tr": {
+"linkler": [
+[
+"https://trtcanlitv-lh.akamaihd.net/i/TRTCOCUK_1@181844/master.m3u8",
+"https://www.trtcocuk.net.tr:443/canli-yayin"
+]
+],
+"site": "http://www.trtcocuk.net.tr/",
+"son": 1797939460
+},
+"TRTTurkPlus8.tr": {
+"linkler": [],
+"site": "https://www.trtturk.com.tr/",
+"son": 1797939460
+},
+"TV100.tr": {
+"linkler": [],
+"site": "https://www.tv100.com/",
+"son": 1797939460
+},
+"TV5.tr": {
+"linkler": [],
+"site": "https://www.tv5.com.tr/",
+"son": 1797939460
+},
+"TV8int.tr": {
+"linkler": [],
+"site": "https://www.tv8.com.tr/sayfa-tv8-international",
+"son": 1797939460
+},
+"TVA.tr": {
+"linkler": [],
+"site": "https://tva.com.tr/?page_id=3683",
+"son": 1797939460
+},
+"TVKayseri.tr": {
+"linkler": [],
+"site": "https://tvkayseri.com.tr/",
+"son": 1797939460
+},
+"TVNET.tr": {
+"linkler": [
+[
+"https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8",
+"https://www.tvnet.com.tr/canli-yayin"
+]
+],
+"site": "https://www.tvnet.com.tr/",
+"son": 1797939460
+},
+"TYTTurk.tr": {
+"linkler": [],
+"site": "https://tytturk.com/",
+"son": 1797939460
+},
+"TabiiSpor6.tr": {
+"linkler": [
+[
+"https://kL9mR2vXw7nQ5pY1sH4tJ3gB6.medya.trt.com.tr/master.m3u8",
+"https://www.tabii.com/tr/watch/live/tabiispor6?trackId=404666"
+],
+[
+"https://rfw2clwss2go9glm.medya.trt.com.tr/out/v1/trt-tabiispor/tabiispor/trt-tabiispor-hls-drm/trt-tabiispor.m3u8",
+"https://www.tabii.com/tr/watch/live/tabiispor6?trackId=404666"
+],
+[
+"https://rfw2clwss2go9glm.medya.trt.com.tr/out/v1/trt-tabiispor/tabii-tv/tabii-tv-hls-drm/trt-tabii-tv.m3u8",
+"https://www.tabii.com/tr/watch/live/tabiispor6?trackId=404666"
+]
+],
+"site": "https://www.tabii.com/tr/watch/live/tabiispor6",
+"son": 1797939460
+},
+"TarihTV.tr": {
+"linkler": [],
+"site": "http://tarihtv.com.tr/",
+"son": 1797939460
+},
+"TarimTV.tr": {
+"linkler": [],
+"site": "https://www.tarimtv.gov.tr/",
+"son": 1797939460
+},
+"TatlisesTV.tr": {
+"linkler": [],
+"site": "http://tatlises.tv/",
+"son": 1797939460
+},
+"TekRumeliTV.tr": {
+"linkler": [],
+"site": "http://www.tekrumelitv.com/",
+"son": 1797939460
+},
+"ToprakTV.tr": {
+"linkler": [],
+"site": "https://www.toprak.tv/",
+"son": 1797939460
+},
+"TrakyaTurk.tr": {
+"linkler": [],
+"site": "https://trakyaturktv.com/canli-yayin",
+"son": 1797939460
+},
+"UUTV1.tr": {
+"linkler": [
+[
+"https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8",
+"https://tv.uskudar.edu.tr/canli-yayin"
+]
+],
+"site": "https://tv.uskudar.edu.tr/",
+"son": 1797939460
+},
+"UUTV2.tr": {
+"linkler": [
+[
+"https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8",
+"https://tv.uskudar.edu.tr/canli-yayin"
+]
+],
+"site": "https://tv.uskudar.edu.tr/",
+"son": 1797939460
+},
+"UcanKusTV.tr": {
+"linkler": [],
+"site": "https://www.ucankus.com/",
+"son": 1797939460
+},
+"UlkeTV.tr": {
+"linkler": [],
+"site": "https://www.ulketv.com.tr/",
+"son": 1797939460
+},
+"UlusalKanal.tr": {
+"linkler": [],
+"site": "https://www.ulusal.com.tr/",
+"son": 1797939460
+},
+"UniversalTV.tr": {
+"linkler": [],
+"site": "http://www.universaltv.com.tr/",
+"son": 1797939460
+},
+"UniversiteTV.tr": {
+"linkler": [],
+"site": "https://www.universitetv.com.tr/",
+"son": 1797939460
+},
+"UskudarUniversitesiTelevizyonu1.tr": {
+"linkler": [
+[
+"https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8",
+"https://tv.uskudar.edu.tr/canli-yayin"
+]
+],
+"site": "https://tv.uskudar.edu.tr/",
+"son": 1797939460
+},
+"VTV.tr": {
+"linkler": [],
+"site": "https://www.vtv.net.tr/",
+"son": 1797939460
+},
+"ViasatExplore.tr": {
+"linkler": [],
+"site": "https://www.viasatexplore.com.tr/",
+"son": 1797939460
+},
+"ViasatHistory.tr": {
+"linkler": [],
+"site": "https://viasathd.com.tr/",
+"son": 1797939460
+},
+"Vizyon58TV.tr": {
+"linkler": [],
+"site": "http://www.vizyon58.com/",
+"son": 1797939460
+},
+"WomanTV.tr": {
+"linkler": [],
+"site": "https://www.womantv.com.tr/",
+"son": 1797939460
+},
+"WorldTurkTV.tr": {
+"linkler": [],
+"site": "https://worldturk.com.tr/world-turk-tv-canli-yayin-izle/",
+"son": 1797939460
+},
+"YabanTV.tr": {
+"linkler": [],
+"site": "https://www.yabantv.com/",
+"son": 1797939460
+},
+"YildizTVEn.tr": {
+"linkler": [],
+"site": "http://www.yildiztv.com.tr/",
+"son": 1797939460
+},
+"tv2.tr": {
+"linkler": [
+[
+"https://tv2.duhnet.tv/S2/HLS_LIVE/tv2np/playlist.m3u8",
+"https://www.tv2.com.tr/canli-yayin"
+],
+[
+"https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd",
+"https://www.tv2.com.tr/canli-yayin"
+]
+],
+"site": "https://www.tv2.com.tr/",
+"son": 1797939460
+}
+}
