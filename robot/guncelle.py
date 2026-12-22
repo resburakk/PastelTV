@@ -93,24 +93,48 @@ def sayfadan_bul(metin, taban):
 
 
 # ---------- Bulma ----------
+_API = {}
+
+
+def api(ad):
+    """Aynı çalışmada aynı dosyayı bir kez indirir."""
+    if ad not in _API:
+        _API[ad] = indir_json(ad)
+    return _API[ad]
+
+
+def logo_haritasi():
+    if "_logo" not in _API:
+        logolar = {}
+        for l in api("logos.json"):
+            # Telefon SVG göstermiyor, bu yüzden diğer biçimler önce gelir.
+            puan = (l.get("format") != "SVG", bool(l.get("in_use")), l.get("feed") is None)
+            if l["channel"] not in logolar or puan > logolar[l["channel"]][0]:
+                logolar[l["channel"]] = (puan, l["url"])
+        _API["_logo"] = {k: v[1] for k, v in logolar.items()}
+    return _API["_logo"]
+
+
+def ulke_kanallari(ayar):
+    """Ülkenin yayında olan, engellenmemiş bütün kanalları (linki olmasa da)."""
+    engelli = {b["channel"] for b in api("blocklist.json")}
+    return {k["id"]: k for k in api("channels.json")
+            if k["country"] == ayar["ulke"] and k["id"] not in engelli
+            and not k.get("is_nsfw") and not k.get("closed")}
+
+
+def kategori(k):
+    return next((GRUPLAR[c] for c in k.get("categories") or [] if c in GRUPLAR), "Genel")
+
+
 def kaynak_iptv_org(ayar):
-    kanallar = {k["id"]: k for k in indir_json("channels.json")}
-    engelli = {b["channel"] for b in indir_json("blocklist.json")}
-    logolar = {}
-    for l in indir_json("logos.json"):
-        # Telefon SVG göstermiyor, bu yüzden diğer biçimler önce gelir.
-        puan = (l.get("format") != "SVG", bool(l.get("in_use")), l.get("feed") is None)
-        if l["channel"] not in logolar or puan > logolar[l["channel"]][0]:
-            logolar[l["channel"]] = (puan, l["url"])
-    for s in indir_json("streams.json"):
+    kanallar, logolar = ulke_kanallari(ayar), logo_haritasi()
+    for s in api("streams.json"):
         k = kanallar.get(s.get("channel"))
-        if not k or k["country"] != ayar["ulke"] or k["id"] in engelli:
+        if not k:
             continue
-        if k.get("is_nsfw") or k.get("closed"):
-            continue
-        kat = next((GRUPLAR[c] for c in k.get("categories") or [] if c in GRUPLAR), "Genel")
         kalite = re.match(r"\d+", s.get("quality") or "")
-        yield {"ad": k["name"], "grup": kat, "logo": logolar.get(k["id"], (0, ""))[1],
+        yield {"ad": k["name"], "grup": kategori(k), "logo": logolar.get(k["id"], ""),
                "url": s["url"], "referrer": s.get("referrer"), "ua": s.get("user_agent"),
                "kalite": int(kalite.group()) if kalite else 0}
 
@@ -124,14 +148,21 @@ def kaynak_m3u(k):
         yield x
 
 
+_ROBOTS = {}
+
+
 def robots_izni(adres):
     p = urlsplit(adres)
-    rp = urllib.robotparser.RobotFileParser()
-    try:
-        rp.parse(indir(f"{p.scheme}://{p.netloc}/robots.txt", sure=10)[0].decode("utf-8", "replace").splitlines())
-    except Exception:
-        return True
-    return rp.can_fetch(UA, adres)
+    kok = f"{p.scheme}://{p.netloc}"
+    if kok not in _ROBOTS:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            rp.parse(indir(kok + "/robots.txt", sure=8)[0].decode("utf-8", "replace").splitlines())
+        except Exception:
+            rp = None
+        _ROBOTS[kok] = rp
+    rp = _ROBOTS[kok]
+    return rp is None or rp.can_fetch(UA, adres)
 
 
 def kaynak_sayfa(k):
@@ -154,11 +185,80 @@ def abonelik_linki(url):
     return bool(re.fullmatch(r"/(live/)?[^/]+/[^/]+/\d+(\.ts)?", p.path))
 
 
+
+# ---------- Keşif: linki olmayan kanalların kendi sitesini gezmek ----------
+YOLLAR = ["canli-yayin", "canli", "canli-izle", "canli-yayin-izle", "live", ""]
+
+
+def sayfa_tara(adres, iframe_izle=True):
+    """Sayfadaki yayın adreslerini (adres, referrer) olarak döner. Oynatıcı
+    başka bir sayfada (iframe) ise bir kat içeri de bakar."""
+    if not robots_izni(adres):
+        return []
+    ham, son, tur = indir(adres, en_fazla=3_000_000, sure=8)
+    if tur and not re.search(r"html|text|javascript", tur):
+        return []
+    metin = ham.decode("utf-8", "replace")
+    bulunan = [(u, son) for u in sayfadan_bul(metin, son)]
+    if not bulunan and iframe_izle:
+        for ifr in re.findall(r"""<iframe[^>]+src=["']([^"']+)""", metin, re.I)[:4]:
+            u = urljoin(son, html.unescape(ifr))
+            if u.startswith("http"):
+                try:
+                    bulunan += sayfa_tara(u, False)
+                except Exception:
+                    pass
+    return bulunan
+
+
+def site_kesfet(site):
+    kok = site.rstrip("/")
+    for yol in YOLLAR:
+        try:
+            linkler = sayfa_tara(f"{kok}/{yol}" if yol else kok + "/")
+        except Exception:
+            continue
+        linkler = [(u, r) for u, r in linkler if not abonelik_linki(u)]
+        if linkler:
+            return list(dict.fromkeys(linkler))[:3]
+    return []
+
+
+def kesif(yapi, kanallar, kayit, simdi):
+    """Kayıtta olup listede olmayan kanallar için sitelerini gezer."""
+    ayar = yapi["ayarlar"]
+    desen = re.compile("|".join(yapi["istenmeyen_kanallar"]) or r"(?!)", re.I)
+    logolar = logo_haritasi()
+    adaylar = [k for k in ulke_kanallari(ayar).values()
+               if k.get("website") and anahtar(k["name"]) not in kanallar and not desen.search(k["name"])]
+
+    def gerekli(k):
+        e = kayit.get(k["id"])
+        # Bulunan linkler kısa ömürlü olabilir: her çalışmada yenile.
+        # Bulunamayanlara üç günde bir yeniden bak.
+        return not e or e["linkler"] or simdi - e["son"] > 3 * GUN
+
+    taranacak = [k for k in adaylar if gerekli(k)]
+    with cf.ThreadPoolExecutor(16) as havuz:
+        for k, linkler in zip(taranacak, havuz.map(lambda k: site_kesfet(k["website"]), taranacak)):
+            kayit[k["id"]] = {"son": simdi, "site": k["website"], "linkler": linkler}
+
+    eklenen = 0
+    for k in adaylar:
+        for url, ref in (kayit.get(k["id"]) or {}).get("linkler", []):
+            kn = kanallar.setdefault(anahtar(k["name"]), {"id": anahtar(k["name"]), "ad": k["name"],
+                                     "grup": kategori(k), "logo": logolar.get(k["id"], ""), "kaynaklar": []})
+            if url not in (y["url"] for y in kn["kaynaklar"]):
+                kn["kaynaklar"].append({"url": url, "referrer": ref, "ua": None, "kalite": 0})
+                eklenen += 1
+    return len(adaylar), len(taranacak), eklenen
+
+
 def topla(yapi):
     desen = re.compile("|".join(yapi["istenmeyen_kanallar"]) or r"(?!)", re.I)
     kanallar, gorulen, rapor = {}, set(), []
     for k in yapi["kaynaklar"]:
-        if not k.get("acik"):
+        if not k.get("acik") or k["tur"] == "kesif":
             continue
         try:
             liste = list({"iptv-org": lambda k: kaynak_iptv_org(yapi["ayarlar"]),
@@ -271,7 +371,16 @@ def calistir():
     gecmis = json_oku(YAYIN / "hafiza.json", {})
     eski = json_oku(YAYIN / "kanallar.json", {}).get("kanallar", [])
 
+    _API.clear(); _ROBOTS.clear()
     kanallar, rapor = topla(yapi)
+    kayit = json_oku(YAYIN / "kesif.json", {})
+    for k in yapi["kaynaklar"]:
+        if k.get("acik") and k["tur"] == "kesif":
+            try:
+                aday, tarandi, eklenen = kesif(yapi, kanallar, kayit, simdi)
+                rapor.append((k["ad"], eklenen, f"listede olmayan {aday} kanal, {tarandi} site tarandı"))
+            except Exception as h:
+                rapor.append((k["ad"], 0, f"okunamadı: {h}"))
     hepsi = [y for k in kanallar.values() for y in k["kaynaklar"]]
     with cf.ThreadPoolExecutor(ayar["es_zamanli_test"]) as havuz:
         sonuclar = list(havuz.map(lambda y: test_et(y, ayar["zaman_asimi_sn"]), hepsi))
@@ -299,6 +408,7 @@ def calistir():
         (YAYIN / "kanallar.m3u").write_text(m3u_yaz(yeni), "utf-8")
         gecmis = {u: g for u, g in gecmis.items() if simdi - g.get("son", 0) < 60 * GUN}
         (YAYIN / "hafiza.json").write_text(json.dumps(gecmis, indent=0, sort_keys=True), "utf-8")
+        (YAYIN / "kesif.json").write_text(json.dumps(kayit, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
 
     onceki, sonraki = {k["id"]: k["ad"] for k in eski}, {k["id"]: k["ad"] for k in yeni}
     gelen = [sonraki[i] for i in sonraki if i not in onceki]

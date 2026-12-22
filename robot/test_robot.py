@@ -80,4 +80,36 @@ class T(unittest.TestCase):
         self.assertEqual(len(oku()), 2)                             # kaynak çöktü: eski liste korundu
         self.assertEqual(len(g.m3u_oku((g.YAYIN / "kanallar.m3u").read_text())), 2)
 
+    def test_kesif(self):
+        g.KOK = Path(tempfile.mkdtemp()); g.YAYIN = g.KOK / "yayin"; (g.KOK / "robot").mkdir()
+        g.API = self.k + "/kapi/"
+        site = lambda i, s: {"id": i, "name": i.split(".")[0], "country": "TR", "categories": ["news"],
+                              "is_nsfw": False, "closed": None, "website": self.k + s}
+        SAYFA.update({
+            "/kapi/channels.json": (200, json.dumps([site("Var.tr", "/x"), site("Sayfa.tr", "/s1"),
+                                                     site("Cerceve.tr", "/s2"), site("Bos.tr", "/s3")])),
+            "/kapi/blocklist.json": (200, "[]"), "/kapi/logos.json": (200, "[]"),
+            "/kapi/streams.json": (200, json.dumps([{"channel": "Var.tr", "url": self.k + "/iyi.m3u8"}])),
+            "/iyi.m3u8": (200, MEDYA),
+            "/s1/canli-yayin": (200, '<script>src="/yayin1.m3u8"</script>'), "/yayin1.m3u8": (200, MEDYA),
+            "/s2/canli": (200, '<iframe src="/oynatici"></iframe>'),
+            "/oynatici": (200, "file: 'https://cdn.invalid/x.m3u8'"),
+            "/s3/": (200, "<html>yayın yok</html>")})
+        (g.KOK / "robot/kaynaklar.json").write_text(json.dumps({
+            "ayarlar": {"ulke": "TR", "es_zamanli_test": 4, "zaman_asimi_sn": 3, "kac_kez_olurse_cikar": 3, "kanal_basina_en_fazla_yedek": 5},
+            "kaynaklar": [{"ad": "o", "tur": "iptv-org", "acik": True}, {"ad": "k", "tur": "kesif", "acik": True}],
+            "istenmeyen_kanallar": []}))
+        g.calistir()
+        k = {x["ad"]: x for x in json.loads((g.YAYIN / "kanallar.json").read_text())["kanallar"]}
+        self.assertEqual(sorted(k), ["Cerceve", "Sayfa", "Var"])
+        self.assertEqual(k["Sayfa"]["kaynaklar"][0]["referrer"], self.k + "/s1/canli-yayin")
+        self.assertEqual(k["Cerceve"]["kaynaklar"][0]["url"], "https://cdn.invalid/x.m3u8")
+        self.assertEqual(k["Cerceve"]["kaynaklar"][0]["referrer"], self.k + "/oynatici")
+        kayit = json.loads((g.YAYIN / "kesif.json").read_text())
+        self.assertEqual(kayit["Bos.tr"]["linkler"], [])
+        SAYFA["/s3/"] = (200, "<html>hala yok</html>")
+        g.calistir()   # boş site üç gün geçmeden yeniden taranmaz
+        self.assertEqual(json.loads((g.YAYIN / "kesif.json").read_text())["Bos.tr"]["son"], kayit["Bos.tr"]["son"])
+
+
 if __name__ == "__main__": unittest.main()
