@@ -1,17 +1,17 @@
 # Robot raporu
 
-Son çalışma: 21.12.2026 18:14 (Türkiye)
+Son çalışma: 22.12.2026 03:33 (Türkiye)
 
-**160 kanal yayınlandı.**
+**159 kanal yayınlandı.**
 
-- Çalışan yayın: 166
-- Telefonda denenecek (bölge engeli olabilir): 10
+- Çalışan yayın: 169
+- Telefonda denenecek (bölge engeli olabilir): 7
 - Ölü yayın: 4
 
 ## Kaynaklar
 - **iptv-org**: 176 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
 
-Yeni gelen: Aras TV
+Yeni gelen: -
 
-Çıkan: -
+Çıkan: Tele 1
