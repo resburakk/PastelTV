@@ -1,12 +1,12 @@
 # Robot raporu
 
-Son çalışma: 23.12.2026 02:04 (Türkiye)
+Son çalışma: 23.12.2026 08:58 (Türkiye)
 
 **178 kanal yayınlandı.**
 
-- Çalışan yayın: 185
-- Telefonda denenecek (bölge engeli olabilir): 17
-- Ölü yayın: 11
+- Çalışan yayın: 169
+- Telefonda denenecek (bölge engeli olabilir): 34
+- Ölü yayın: 10
 
 ## Kaynaklar
 - **iptv-org**: 176 yayın, tamam
@@ -15,4 +15,4 @@ Son çalışma: 23.12.2026 02:04 (Türkiye)
 
 Yeni gelen: -
 
-Çıkan: Bir TV, Elmas TV, Kardelen TV, Rumeli TV, On Medya TV
+Çıkan: -
