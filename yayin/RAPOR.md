@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 23.12.2026 16:45 (Türkiye)
+Son çalışma: 24.12.2026 01:55 (Türkiye)
 
 **177 kanal yayınlandı.**
 
-- Çalışan yayın: 182
-- Telefonda denenecek (bölge engeli olabilir): 20
-- Ölü yayın: 11
+- Çalışan yayın: 183
+- Telefonda denenecek (bölge engeli olabilir): 17
+- Ölü yayın: 9
 
 ## Kaynaklar
 - **iptv-org**: 176 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
-- **Kanal siteleri (otomatik keşif)**: 33 yayın, listede olmayan 192 kanal, 24 site tarandı
+- **Kanal siteleri (otomatik keşif)**: 29 yayın, listede olmayan 193 kanal, 25 site tarandı
 
-Yeni gelen: Tele 1
+Yeni gelen: Cine 5 TV
 
-Çıkan: ETV Manisa, Semerkand TV
+Çıkan: Cosmo EN
