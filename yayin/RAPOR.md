@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 23.12.2026 08:58 (Türkiye)
+Son çalışma: 23.12.2026 16:45 (Türkiye)
 
-**178 kanal yayınlandı.**
+**177 kanal yayınlandı.**
 
-- Çalışan yayın: 169
-- Telefonda denenecek (bölge engeli olabilir): 34
-- Ölü yayın: 10
+- Çalışan yayın: 182
+- Telefonda denenecek (bölge engeli olabilir): 20
+- Ölü yayın: 11
 
 ## Kaynaklar
 - **iptv-org**: 176 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
 - **Kanal siteleri (otomatik keşif)**: 33 yayın, listede olmayan 192 kanal, 24 site tarandı
 
-Yeni gelen: -
+Yeni gelen: Tele 1
 
-Çıkan: -
+Çıkan: ETV Manisa, Semerkand TV

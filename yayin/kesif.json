@@ -7,7 +7,7 @@
 ]
 ],
 "site": "https://amc.wns.live/",
-"son": 1798005504
+"son": 1798033528
 },
 "ASFTV.tr": {
 "linkler": [],
@@ -55,7 +55,7 @@
 ]
 ],
 "site": "https://www.alanyapostatv.com/",
-"son": 1798005504
+"son": 1798033528
 },
 "AnadoluAgency.tr": {
 "linkler": [],
@@ -135,20 +135,20 @@
 "CosmoEN.tr": {
 "linkler": [
 [
-"https://vod-adaptive-ak.vimeocdn.com/exp=1798009131~acl=%2Fc5e1b60e-5a05-43f3-8485-ec4034bc9649%2Fpsid%3D3cd14e7afecc706f1488f53dd3c04a9eb98ef5251798005531%2F%2A~hmac=c6bbc737f11fbf6e98a9799f4f1ea2df02f3d2b87f1258f869ab01e31d80803f/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=3cd14e7afecc706f1488f53dd3c04a9eb98ef5251798005531/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
+"https://vod-adaptive-ak.vimeocdn.com/exp=1798037147~acl=%2Fc5e1b60e-5a05-43f3-8485-ec4034bc9649%2Fpsid%3D8b8f28ae4010f57494e9db0b6cb147c9e5b4f8ab1798033547%2F%2A~hmac=f86f8c58a9474d7693633212b9134b98fe56855fd7c975e60e1537df76ba7409/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=8b8f28ae4010f57494e9db0b6cb147c9e5b4f8ab1798033547/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
 "https://player.vimeo.com/video/1174687796?color&autopause=0&loop=1&muted=0&title=0&portrait=0&byline=0&h=6592483f70#t="
 ],
 [
-"https://vod-adaptive-ak.vimeocdn.com/exp=1798009131~acl=%2Fc5e1b60e-5a05-43f3-8485-ec4034bc9649%2Fpsid%3D3cd14e7afecc706f1488f53dd3c04a9eb98ef5251798005531%2F%2A~hmac=c6bbc737f11fbf6e98a9799f4f1ea2df02f3d2b87f1258f869ab01e31d80803f/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=3cd14e7afecc706f1488f53dd3c04a9eb98ef5251798005531/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=av1-hevc-opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
+"https://vod-adaptive-ak.vimeocdn.com/exp=1798037147~acl=%2Fc5e1b60e-5a05-43f3-8485-ec4034bc9649%2Fpsid%3D8b8f28ae4010f57494e9db0b6cb147c9e5b4f8ab1798033547%2F%2A~hmac=f86f8c58a9474d7693633212b9134b98fe56855fd7c975e60e1537df76ba7409/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=8b8f28ae4010f57494e9db0b6cb147c9e5b4f8ab1798033547/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=av1-hevc-opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
 "https://player.vimeo.com/video/1174687796?color&autopause=0&loop=1&muted=0&title=0&portrait=0&byline=0&h=6592483f70#t="
 ],
 [
-"https://skyfire.vimeocdn.com/1798009131-0xff0d5f7560934b082f067d6a1db548a140100509/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=3cd14e7afecc706f1488f53dd3c04a9eb98ef5251798005531/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=av1-hevc-opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
+"https://skyfire.vimeocdn.com/1798037147-0x22d871f1a8dc8159ce347412ed731dbfdb73f42a/c5e1b60e-5a05-43f3-8485-ec4034bc9649/psid=8b8f28ae4010f57494e9db0b6cb147c9e5b4f8ab1798033547/v2/playlist/av/primary/sub/288798149-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&locale=en&omit=av1-hevc-opus&pathsig=8c953e4f~gvEW0S0SzN7TbqT-jWf-U7bxuDnwZShlOI79n8sVf9U&qsr=1&r=dXM%3D&rh=4zoUrN&sf=fmp4",
 "https://player.vimeo.com/video/1174687796?color&autopause=0&loop=1&muted=0&title=0&portrait=0&byline=0&h=6592483f70#t="
 ]
 ],
 "site": "https://cosmobluemedia.com/cosmo-en/",
-"son": 1798005504
+"son": 1798033528
 },
 "DRTDenizli.tr": {
 "linkler": [],
@@ -203,7 +203,7 @@
 ]
 ],
 "site": "https://www.elmas67.com/",
-"son": 1798005504
+"son": 1798033528
 },
 "ErzurumWebTV.tr": {
 "linkler": [],
@@ -413,7 +413,7 @@
 ]
 ],
 "site": "https://www.gzt.com/",
-"son": 1798005504
+"son": 1798033528
 },
 "GaziantepOlayTV.tr": {
 "linkler": [],
@@ -478,7 +478,7 @@
 ]
 ],
 "site": "http://kanal3.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "Kanal33.tr": {
 "linkler": [],
@@ -526,7 +526,7 @@
 ]
 ],
 "site": "https://www.kanal7.com/",
-"son": 1798005504
+"son": 1798033528
 },
 "KanalB.tr": {
 "linkler": [
@@ -536,7 +536,7 @@
 ]
 ],
 "site": "http://www.kanalb.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "KanalS.tr": {
 "linkler": [],
@@ -556,7 +556,7 @@
 ]
 ],
 "site": "https://kanalurfa.com/",
-"son": 1798005504
+"son": 1798033528
 },
 "KanalZ.tr": {
 "linkler": [],
@@ -571,7 +571,7 @@
 ]
 ],
 "site": "http://kardelentv.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "KonTV.tr": {
 "linkler": [
@@ -581,7 +581,7 @@
 ]
 ],
 "site": "http://www.kontv.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "KoyTV.tr": {
 "linkler": [],
@@ -606,7 +606,7 @@
 ]
 ],
 "site": "https://www.kudustv.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "LiderHaber.tr": {
 "linkler": [],
@@ -721,7 +721,7 @@
 ]
 ],
 "site": "http://www.onmedya.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "OncuTV.tr": {
 "linkler": [],
@@ -761,7 +761,7 @@
 ]
 ],
 "site": "http://www.rumelitv.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "SalamTV.tr": {
 "linkler": [],
@@ -776,12 +776,12 @@
 "ShowMax.tr": {
 "linkler": [
 [
-"https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798012706&st=r15YYKRhzwPr7bfuYBhZdg&tv=1",
+"https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798040730&st=P4l_FxlzVeLGPUHvXKbZkA&tv=1",
 "http://www.showmax.com.tr/canli-yayin"
 ]
 ],
 "site": "http://www.showmax.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "Sinema1001.tr": {
 "linkler": [],
@@ -866,7 +866,7 @@
 ]
 ],
 "site": "https://www.tgrt.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "TGRTBelgesel.tr": {
 "linkler": [],
@@ -881,12 +881,12 @@
 "TLC.tr": {
 "linkler": [
 [
-"https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=YnYxeFBsaXNKL0FuQkd6ZEc0ZjBzSUc3YXpCTTJPbVJnaUlXVHJ5MGljVT0=",
+"https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=K1JuZ3VCZnFodEZvK2dQWW4vS05BQVFRVFVEaHRBb3JwTEFkOWZ0RU0yYz0=",
 "https://www.tlctv.com.tr/canli-izle"
 ]
 ],
 "site": "https://www.tlctv.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "TMB.tr": {
 "linkler": [],
@@ -911,7 +911,7 @@
 ]
 ],
 "site": "http://www.trtcocuk.net.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "TRTTurkPlus8.tr": {
 "linkler": [],
@@ -951,7 +951,7 @@
 ]
 ],
 "site": "https://www.tvnet.com.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "TYTTurk.tr": {
 "linkler": [],
@@ -974,7 +974,7 @@
 ]
 ],
 "site": "https://www.tabii.com/tr/watch/live/tabiispor6",
-"son": 1798005504
+"son": 1798033528
 },
 "TarihTV.tr": {
 "linkler": [],
@@ -1014,7 +1014,7 @@
 ]
 ],
 "site": "https://tv.uskudar.edu.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "UUTV2.tr": {
 "linkler": [
@@ -1024,7 +1024,7 @@
 ]
 ],
 "site": "https://tv.uskudar.edu.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "UcanKusTV.tr": {
 "linkler": [],
@@ -1059,7 +1059,7 @@
 ]
 ],
 "site": "https://tv.uskudar.edu.tr/",
-"son": 1798005504
+"son": 1798033528
 },
 "VTV.tr": {
 "linkler": [],
@@ -1113,6 +1113,6 @@
 ]
 ],
 "site": "https://www.tv2.com.tr/",
-"son": 1798005504
+"son": 1798033528
 }
 }
