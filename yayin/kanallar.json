@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncellendi": 1798066502,
+ "guncellendi": 1798092042,
  "kanallar": [
   {
    "id": "gzt",
@@ -14,7 +14,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 95.2
+     "puan": 97.1
     }
    ]
   },
@@ -70,7 +70,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.6
+     "puan": 105.9
     }
    ]
   },
@@ -86,7 +86,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.0
+     "puan": 108.3
     }
    ]
   },
@@ -102,7 +102,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.1
+     "puan": 104.5
     }
    ]
   },
@@ -118,7 +118,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 105.1
+     "puan": 105.4
     }
    ]
   },
@@ -134,7 +134,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.1
+     "puan": 108.3
     }
    ]
   },
@@ -150,7 +150,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.1
+     "puan": 109.4
     }
    ]
   },
@@ -166,7 +166,7 @@
      "ua": null,
      "kalite": 480,
      "durum": "calisiyor",
-     "puan": 81.1
+     "puan": 87.2
     }
    ]
   },
@@ -182,7 +182,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.4
+     "puan": 106.7
     },
     {
      "url": "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web",
@@ -190,7 +190,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.6
+     "puan": 105.1
     }
    ]
   },
@@ -206,7 +206,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.7
+     "puan": 106.5
     }
    ]
   },
@@ -222,7 +222,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.2
+     "puan": 108.5
     }
    ]
   },
@@ -238,7 +238,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.1
+     "puan": 104.6
     }
    ]
   },
@@ -254,7 +254,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.0
+     "puan": 106.3
     }
    ]
   },
@@ -270,7 +270,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.5
+     "puan": 106.8
     }
    ]
   },
@@ -286,7 +286,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.6
+     "puan": 108.9
     }
    ]
   },
@@ -302,7 +302,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.0
+     "puan": 108.1
     }
    ]
   },
@@ -318,7 +318,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.2
+     "puan": 108.6
     }
    ]
   },
@@ -350,7 +350,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.9
+     "puan": 109.3
     },
     {
      "url": "http://190.93.224.42/KANAL-D-DRAMA/index.m3u8",
@@ -358,7 +358,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 105.9
+     "puan": 106.2
     },
     {
      "url": "http://38.250.174.39:8199/play/a03r/index.m3u8",
@@ -366,7 +366,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 105.9
+     "puan": 106.0
     }
    ]
   },
@@ -382,23 +382,23 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.4
-    },
-    {
-     "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-     "referrer": null,
-     "ua": null,
-     "kalite": 720,
-     "durum": "calisiyor",
-     "puan": 83.6
+     "puan": 105.8
     },
     {
      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
      "referrer": null,
      "ua": null,
      "kalite": 720,
+     "durum": "calisiyor",
+     "puan": 82.1
+    },
+    {
+     "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+     "referrer": null,
+     "ua": null,
+     "kalite": 720,
      "durum": "belirsiz",
-     "puan": 76.9
+     "puan": 74.6
     }
    ]
   },
@@ -409,7 +409,7 @@
    "logo": "https://i.imgur.com/456FWA7.png",
    "kaynaklar": [
     {
-     "url": "https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798073704&st=giS7zpTixIe8n6Jr6Nrd_A&tv=1",
+     "url": "https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798099244&st=P3XUSsTTCe9-8Co_xsDRTQ&tv=1",
      "referrer": "http://www.showmax.com.tr/canli-yayin",
      "ua": null,
      "kalite": 0,
@@ -430,7 +430,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 101.2
+     "puan": 101.6
     }
    ]
   },
@@ -446,7 +446,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.2
+     "puan": 106.5
     }
    ]
   },
@@ -462,7 +462,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 104.7
+     "puan": 105.7
     }
    ]
   },
@@ -478,7 +478,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.0
+     "puan": 108.2
     }
    ]
   },
@@ -494,7 +494,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 96.2
+     "puan": 99.0
     }
    ]
   },
@@ -510,7 +510,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 94.8
+     "puan": 96.9
     },
     {
      "url": "https://postatv.cdn-yayin.tr/postatv/index.m3u8?_=1",
@@ -518,7 +518,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 94.7
+     "puan": 96.6
     },
     {
      "url": "https://win4.yayin.com.tr/postatv/postatv/playlist.m3u8",
@@ -542,7 +542,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.4
+     "puan": 105.5
     }
    ]
   },
@@ -558,7 +558,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 98.8
+     "puan": 101.6
     }
    ]
   },
@@ -573,8 +573,8 @@
      "referrer": null,
      "ua": null,
      "kalite": 576,
-     "durum": "calisiyor",
-     "puan": 94.0
+     "durum": "olu",
+     "puan": 66.5
     }
    ]
   },
@@ -590,7 +590,7 @@
      "ua": null,
      "kalite": 360,
      "durum": "calisiyor",
-     "puan": 96.5
+     "puan": 97.8
     },
     {
      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
@@ -598,7 +598,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 86.6
+     "puan": 91.8
     }
    ]
   },
@@ -614,7 +614,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.4
+     "puan": 108.8
     }
    ]
   },
@@ -630,7 +630,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.0
+     "puan": 106.3
     }
    ]
   },
@@ -646,7 +646,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.2
+     "puan": 108.5
     }
    ]
   },
@@ -662,7 +662,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.1
+     "puan": 108.4
     }
    ]
   },
@@ -678,7 +678,7 @@
      "ua": null,
      "kalite": 480,
      "durum": "calisiyor",
-     "puan": 102.0
+     "puan": 102.4
     }
    ]
   },
@@ -694,7 +694,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.0
+     "puan": 104.5
     }
    ]
   },
@@ -710,7 +710,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 98.1
+     "puan": 100.5
     }
    ]
   },
@@ -726,7 +726,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 107.8
+     "puan": 107.9
     }
    ]
   },
@@ -742,7 +742,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 62.2
+     "puan": 73.8
     }
    ]
   },
@@ -758,7 +758,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.1
+     "puan": 104.5
     }
    ]
   },
@@ -774,7 +774,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.2
+     "puan": 108.5
     }
    ]
   },
@@ -790,7 +790,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.9
+     "puan": 107.3
     }
    ]
   },
@@ -806,7 +806,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.2
+     "puan": 104.6
     }
    ]
   },
@@ -822,7 +822,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 97.0
+     "puan": 99.6
     }
    ]
   },
@@ -838,7 +838,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.8
+     "puan": 106.1
     }
    ]
   },
@@ -854,7 +854,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.0
+     "puan": 104.5
     }
    ]
   },
@@ -870,7 +870,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.1
+     "puan": 108.3
     }
    ]
   },
@@ -886,7 +886,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.1
+     "puan": 109.5
     }
    ]
   },
@@ -902,7 +902,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.2
+     "puan": 104.6
     }
    ]
   },
@@ -918,7 +918,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 103.9
+     "puan": 104.4
     }
    ]
   },
@@ -934,7 +934,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.4
+     "puan": 108.7
     },
     {
      "url": "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8",
@@ -942,7 +942,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.3
+     "puan": 104.7
     }
    ]
   },
@@ -958,7 +958,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 96.7
+     "puan": 99.4
     }
    ]
   },
@@ -974,7 +974,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 94.5
+     "puan": 96.3
     }
    ]
   },
@@ -990,7 +990,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.4
+     "puan": 105.6
     }
    ]
   },
@@ -1006,7 +1006,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 96.8
+     "puan": 99.4
     }
    ]
   },
@@ -1030,7 +1030,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 94.4
+     "puan": 96.5
     },
     {
      "url": "https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8",
@@ -1054,7 +1054,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 94.7
+     "puan": 96.7
     }
    ]
   },
@@ -1070,7 +1070,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 107.6
+     "puan": 107.8
     }
    ]
   },
@@ -1086,7 +1086,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 96.8
+     "puan": 99.4
     }
    ]
   },
@@ -1102,7 +1102,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 87.0
+     "puan": 91.1
     }
    ]
   },
@@ -1118,7 +1118,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 96.9
+     "puan": 99.5
     }
    ]
   },
@@ -1134,7 +1134,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 102.9
+     "puan": 103.4
     }
    ]
   },
@@ -1150,7 +1150,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.0
+     "puan": 108.3
     }
    ]
   },
@@ -1166,7 +1166,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.7
+     "puan": 107.2
     }
    ]
   },
@@ -1182,7 +1182,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.1
+     "puan": 108.3
     }
    ]
   },
@@ -1198,7 +1198,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "belirsiz",
-     "puan": 79.1
+     "puan": 70.4
     }
    ]
   },
@@ -1214,7 +1214,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.1
+     "puan": 104.6
     }
    ]
   },
@@ -1230,7 +1230,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.4
+     "puan": 105.6
     }
    ]
   },
@@ -1246,7 +1246,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.7
+     "puan": 107.2
     }
    ]
   },
@@ -1262,7 +1262,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 71.3
+     "puan": 82.4
     }
    ]
   },
@@ -1278,7 +1278,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 103.0
+     "puan": 103.5
     }
    ]
   },
@@ -1294,7 +1294,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.2
+     "puan": 109.5
     }
    ]
   },
@@ -1310,7 +1310,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.4
+     "puan": 105.6
     }
    ]
   },
@@ -1326,7 +1326,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.1
+     "puan": 108.5
     }
    ]
   },
@@ -1342,7 +1342,7 @@
      "ua": null,
      "kalite": 480,
      "durum": "calisiyor",
-     "puan": 104.0
+     "puan": 104.3
     }
    ]
   },
@@ -1358,7 +1358,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.8
+     "puan": 107.3
     }
    ]
   },
@@ -1374,7 +1374,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.5
+     "puan": 107.5
     }
    ]
   },
@@ -1390,7 +1390,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.5
+     "puan": 107.0
     },
     {
      "url": "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8",
@@ -1398,7 +1398,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 96.9
+     "puan": 99.5
     }
    ]
   },
@@ -1414,7 +1414,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.5
+     "puan": 107.0
     },
     {
      "url": "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8",
@@ -1422,7 +1422,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.3
+     "puan": 104.7
     }
    ]
   },
@@ -1438,7 +1438,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.8
+     "puan": 107.2
     }
    ]
   },
@@ -1454,7 +1454,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.5
+     "puan": 107.3
     }
    ]
   },
@@ -1470,7 +1470,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.3
+     "puan": 109.6
     }
    ]
   },
@@ -1486,7 +1486,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.4
+     "puan": 106.8
     }
    ]
   },
@@ -1502,7 +1502,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 97.1
+     "puan": 99.7
     }
    ]
   },
@@ -1518,7 +1518,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.6
+     "puan": 105.9
     }
    ]
   },
@@ -1534,7 +1534,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "olu",
-     "puan": 31.2
+     "puan": 23.9
     }
    ]
   },
@@ -1550,7 +1550,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.1
+     "puan": 104.5
     }
    ]
   },
@@ -1566,7 +1566,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.1
+     "puan": 104.5
     }
    ]
   },
@@ -1582,7 +1582,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 97.0
+     "puan": 99.6
     }
    ]
   },
@@ -1598,7 +1598,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 100.9
+     "puan": 101.3
     }
    ]
   },
@@ -1614,7 +1614,7 @@
      "ua": null,
      "kalite": 1440,
      "durum": "calisiyor",
-     "puan": 108.1
+     "puan": 108.4
     }
    ]
   },
@@ -1629,8 +1629,8 @@
      "referrer": null,
      "ua": null,
      "kalite": 1440,
-     "durum": "belirsiz",
-     "puan": 77.9
+     "durum": "calisiyor",
+     "puan": 87.1
     }
    ]
   },
@@ -1646,7 +1646,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.1
+     "puan": 106.2
     }
    ]
   },
@@ -1678,7 +1678,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 98.9
+     "puan": 98.3
     }
    ]
   },
@@ -1694,7 +1694,7 @@
      "ua": null,
      "kalite": 1440,
      "durum": "belirsiz",
-     "puan": 78.0
+     "puan": 72.3
     }
    ]
   },
@@ -1710,7 +1710,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.2
+     "puan": 105.9
     }
    ]
   },
@@ -1742,7 +1742,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.9
+     "puan": 106.2
     },
     {
      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8",
@@ -1750,7 +1750,7 @@
      "ua": null,
      "kalite": 540,
      "durum": "calisiyor",
-     "puan": 103.5
+     "puan": 103.6
     }
    ]
   },
@@ -1766,7 +1766,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 98.1
+     "puan": 100.5
     }
    ]
   },
@@ -1782,7 +1782,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.0
+     "puan": 108.3
     }
    ]
   },
@@ -1798,7 +1798,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.1
+     "puan": 109.4
     }
    ]
   },
@@ -1814,7 +1814,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.3
+     "puan": 104.7
     }
    ]
   },
@@ -1830,7 +1830,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.0
+     "puan": 108.4
     }
    ]
   },
@@ -1846,7 +1846,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 98.1
+     "puan": 100.5
     }
    ]
   },
@@ -1862,7 +1862,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 101.6
+     "puan": 102.0
     }
    ]
   },
@@ -1878,7 +1878,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 94.8
+     "puan": 96.8
     }
    ]
   },
@@ -1894,7 +1894,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 107.5
+     "puan": 108.0
     }
    ]
   },
@@ -1910,7 +1910,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 95.7
+     "puan": 97.6
     }
    ]
   },
@@ -1926,55 +1926,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 96.9
-    }
-   ]
-  },
-  {
-   "id": "uskudaruniversitesitelevizyonu1",
-   "ad": "Uskudar Universitesi Televizyonu 1",
-   "grup": "Genel",
-   "logo": "https://i.imgur.com/H5kOQz5.png",
-   "kaynaklar": [
-    {
-     "url": "https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8",
-     "referrer": "https://tv.uskudar.edu.tr/canli-yayin",
-     "ua": null,
-     "kalite": 0,
-     "durum": "calisiyor",
-     "puan": 100.5
-    }
-   ]
-  },
-  {
-   "id": "uutv1",
-   "ad": "UU TV 1",
-   "grup": "Genel",
-   "logo": "https://i.imgur.com/H5kOQz5.png",
-   "kaynaklar": [
-    {
-     "url": "https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8",
-     "referrer": "https://tv.uskudar.edu.tr/canli-yayin",
-     "ua": null,
-     "kalite": 0,
-     "durum": "calisiyor",
-     "puan": 100.7
-    }
-   ]
-  },
-  {
-   "id": "uutv2",
-   "ad": "UU TV 2",
-   "grup": "Genel",
-   "logo": "https://i.imgur.com/FjFjdY5.png",
-   "kaynaklar": [
-    {
-     "url": "https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8",
-     "referrer": "https://tv.uskudar.edu.tr/canli-yayin",
-     "ua": null,
-     "kalite": 0,
-     "durum": "calisiyor",
-     "puan": 100.8
+     "puan": 99.5
     }
    ]
   },
@@ -1990,7 +1942,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.1
+     "puan": 104.6
     }
    ]
   },
@@ -2006,7 +1958,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.3
+     "puan": 108.6
     }
    ]
   },
@@ -2022,7 +1974,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.7
+     "puan": 106.0
     }
    ]
   },
@@ -2038,15 +1990,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.1
-    },
-    {
-     "url": "https://tv.ensonhaber.com/tv24/tv24.m3u8",
-     "referrer": null,
-     "ua": null,
-     "kalite": 720,
-     "durum": "olu",
-     "puan": 31.7
+     "puan": 109.4
     }
    ]
   },
@@ -2062,7 +2006,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.0
+     "puan": 109.4
     }
    ]
   },
@@ -2078,7 +2022,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 101.7
+     "puan": 103.0
     }
    ]
   },
@@ -2094,7 +2038,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.3
+     "puan": 109.6
     }
    ]
   },
@@ -2126,7 +2070,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 105.4
+     "puan": 105.7
     }
    ]
   },
@@ -2142,7 +2086,7 @@
      "ua": null,
      "kalite": 900,
      "durum": "calisiyor",
-     "puan": 97.6
+     "puan": 100.3
     }
    ]
   },
@@ -2158,7 +2102,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 105.8
+     "puan": 106.1
     }
    ]
   },
@@ -2174,7 +2118,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 67.3
+     "puan": 78.9
     }
    ]
   },
@@ -2190,7 +2134,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.5
+     "puan": 105.8
     }
    ]
   },
@@ -2206,7 +2150,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.6
+     "puan": 106.9
     }
    ]
   },
@@ -2222,7 +2166,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 107.8
+     "puan": 108.2
     }
    ]
   },
@@ -2238,7 +2182,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.4
+     "puan": 105.6
     }
    ]
   },
@@ -2254,7 +2198,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.4
+     "puan": 106.7
     }
    ]
   },
@@ -2270,7 +2214,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.9
+     "puan": 106.2
     },
     {
      "url": "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8",
@@ -2278,7 +2222,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.9
+     "puan": 106.2
     }
    ]
   },
@@ -2294,7 +2238,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.5
+     "puan": 106.9
     }
    ]
   },
@@ -2310,7 +2254,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.2
+     "puan": 108.5
     }
    ]
   },
@@ -2326,7 +2270,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 95.7
+     "puan": 97.6
     }
    ]
   },
@@ -2342,7 +2286,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.0
+     "puan": 104.4
     }
    ]
   },
@@ -2358,7 +2302,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.6
+     "puan": 108.9
     }
    ]
   },
@@ -2374,7 +2318,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 102.2
+     "puan": 101.7
     }
    ]
   },
@@ -2390,7 +2334,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 107.4
+     "puan": 106.9
     }
    ]
   },
@@ -2406,7 +2350,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.6
+     "puan": 109.0
     }
    ]
   },
@@ -2422,7 +2366,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.2
+     "puan": 106.6
     }
    ]
   },
@@ -2446,7 +2390,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.4
+     "puan": 104.7
     },
     {
      "url": "https://cdn.pishow.tv/ott/live/266/master.m3u8",
@@ -2454,7 +2398,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 103.9
+     "puan": 104.3
     },
     {
      "url": "https://fta.ektv.in/live/416/master.m3u8",
@@ -2462,7 +2406,7 @@
      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 103.7
+     "puan": 104.0
     },
     {
      "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
@@ -2470,7 +2414,7 @@
      "ua": null,
      "kalite": 0,
      "durum": "calisiyor",
-     "puan": 101.0
+     "puan": 101.3
     }
    ]
   },
@@ -2486,7 +2430,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 100.8
+     "puan": 103.1
     }
    ]
   },
@@ -2502,7 +2446,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.4
+     "puan": 109.7
     }
    ]
   },
@@ -2518,7 +2462,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 107.9
+     "puan": 108.3
     }
    ]
   },
@@ -2550,7 +2494,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.3
+     "puan": 105.7
     }
    ]
   },
@@ -2566,7 +2510,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 104.5
+     "puan": 105.0
     }
    ]
   },
@@ -2582,7 +2526,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.2
+     "puan": 106.5
     }
    ]
   },
@@ -2598,7 +2542,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.5
+     "puan": 105.9
     }
    ]
   },
@@ -2614,7 +2558,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.5
+     "puan": 105.9
     }
    ]
   },
@@ -2630,7 +2574,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.6
+     "puan": 105.9
     }
    ]
   },
@@ -2646,7 +2590,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.6
+     "puan": 106.0
     }
    ]
   },
@@ -2662,7 +2606,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 105.8
+     "puan": 106.4
     }
    ]
   },
@@ -2678,7 +2622,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 105.9
+     "puan": 106.5
     }
    ]
   },
@@ -2694,7 +2638,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.2
+     "puan": 106.6
     }
    ]
   },
@@ -2710,7 +2654,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.2
+     "puan": 106.6
     }
    ]
   },
@@ -2726,7 +2670,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 106.3
+     "puan": 106.8
     }
    ]
   },
@@ -2742,7 +2686,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 106.3
+     "puan": 106.4
     }
    ]
   },
@@ -2758,7 +2702,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 91.4
+     "puan": 96.2
     }
    ]
   },
@@ -2774,7 +2718,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.0
+     "puan": 108.5
     }
    ]
   },
@@ -2822,7 +2766,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 105.2
+     "puan": 103.4
     }
    ]
   },
@@ -2870,7 +2814,7 @@
      "ua": null,
      "kalite": 1440,
      "durum": "calisiyor",
-     "puan": 107.5
+     "puan": 107.6
     }
    ]
   },
@@ -2886,7 +2830,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 109.3
+     "puan": 109.6
     }
    ]
   },
@@ -2902,7 +2846,7 @@
      "ua": null,
      "kalite": 1080,
      "durum": "calisiyor",
-     "puan": 108.1
+     "puan": 108.3
     }
    ]
   },
@@ -2913,7 +2857,7 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
    "kaynaklar": [
     {
-     "url": "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=YkozREFJOGEyTVVEK2VMd3RiQUo3bzVySGV4YzhHSXBwZE1YQW01Y0hEVT0=",
+     "url": "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=amwydEhwVE5MRzFZOUpHSWFQYyt0MGhsOGc1TStFYm9jUUVtUmw5OFNGbz0=",
      "referrer": "https://www.tlctv.com.tr/canli-izle",
      "ua": null,
      "kalite": 0,
@@ -2934,7 +2878,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 103.2
+     "puan": 103.5
     },
     {
      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
@@ -2942,7 +2886,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 99.4
+     "puan": 100.4
     }
    ]
   },
@@ -2958,7 +2902,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 103.2
+     "puan": 103.5
     },
     {
      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
@@ -2966,7 +2910,7 @@
      "ua": null,
      "kalite": 576,
      "durum": "calisiyor",
-     "puan": 99.8
+     "puan": 100.4
     }
    ]
   },
@@ -2982,7 +2926,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 103.8
+     "puan": 104.4
     }
    ]
   },
@@ -2998,7 +2942,7 @@
      "ua": null,
      "kalite": 1440,
      "durum": "calisiyor",
-     "puan": 108.6
+     "puan": 108.9
     }
    ]
   },
@@ -3030,7 +2974,7 @@
      "ua": null,
      "kalite": 720,
      "durum": "calisiyor",
-     "puan": 105.6
+     "puan": 105.8
     }
    ]
   }

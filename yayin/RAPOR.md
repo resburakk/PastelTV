@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 24.12.2026 01:55 (Türkiye)
+Son çalışma: 24.12.2026 09:00 (Türkiye)
 
-**177 kanal yayınlandı.**
+**174 kanal yayınlandı.**
 
-- Çalışan yayın: 183
-- Telefonda denenecek (bölge engeli olabilir): 17
-- Ölü yayın: 9
+- Çalışan yayın: 180
+- Telefonda denenecek (bölge engeli olabilir): 16
+- Ölü yayın: 10
 
 ## Kaynaklar
 - **iptv-org**: 176 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
-- **Kanal siteleri (otomatik keşif)**: 29 yayın, listede olmayan 193 kanal, 25 site tarandı
+- **Kanal siteleri (otomatik keşif)**: 26 yayın, listede olmayan 193 kanal, 22 site tarandı
 
-Yeni gelen: Cine 5 TV
+Yeni gelen: -
 
-Çıkan: Cosmo EN
+Çıkan: Uskudar Universitesi Televizyonu 1, UU TV 1, UU TV 2

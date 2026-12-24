@@ -46,7 +46,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-id="showmax" tvg-logo="https://i.imgur.com/456FWA7.png" group-title="Eğlence",Show Max
 #EXTVLCOPT:http-referrer=http://www.showmax.com.tr/canli-yayin
-https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798073704&st=giS7zpTixIe8n6Jr6Nrd_A&tv=1
+https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798099244&st=P3XUSsTTCe9-8Co_xsDRTQ&tv=1
 #EXTINF:-1 tvg-id="grandcinema" tvg-logo="" group-title="Film",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="sabantv" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" group-title="Film",Saban TV
@@ -237,15 +237,6 @@ https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&c
 https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="urfanatiktv" tvg-logo="https://i.imgur.com/8KO0uxn.png" group-title="Genel",Urfa Natik TV
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
-#EXTINF:-1 tvg-id="uskudaruniversitesitelevizyonu1" tvg-logo="https://i.imgur.com/H5kOQz5.png" group-title="Genel",Uskudar Universitesi Televizyonu 1
-#EXTVLCOPT:http-referrer=https://tv.uskudar.edu.tr/canli-yayin
-https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="uutv1" tvg-logo="https://i.imgur.com/H5kOQz5.png" group-title="Genel",UU TV 1
-#EXTVLCOPT:http-referrer=https://tv.uskudar.edu.tr/canli-yayin
-https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="uutv2" tvg-logo="https://i.imgur.com/FjFjdY5.png" group-title="Genel",UU TV 2
-#EXTVLCOPT:http-referrer=https://tv.uskudar.edu.tr/canli-yayin
-https://b01c02nl.mediatriple.net/videoonlylive/psikoyorum_live/broadcast_6128b034550bd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="van65tv" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" group-title="Genel",Van 65 TV
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 #EXTINF:-1 tvg-id="vavtv" tvg-logo="https://i.imgur.com/jw0gB8L.png" group-title="Genel",Vav TV
@@ -360,7 +351,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/d
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="tlc" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Yaşam",TLC
 #EXTVLCOPT:http-referrer=https://www.tlctv.com.tr/canli-izle
-https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=YkozREFJOGEyTVVEK2VMd3RiQUo3bzVySGV4YzhHSXBwZE1YQW01Y0hEVT0=
+https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=amwydEhwVE5MRzFZOUpHSWFQYyt0MGhsOGc1TStFYm9jUUVtUmw5OFNGbz0=
 #EXTINF:-1 tvg-id="minikacocuk" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="Çocuk",Minika Cocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="minikago" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Çocuk",Minika Go
