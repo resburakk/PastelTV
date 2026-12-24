@@ -7,7 +7,7 @@
 ]
 ],
 "site": "https://amc.wns.live/",
-"son": 1798092042
+"son": 1798120229
 },
 "ASFTV.tr": {
 "linkler": [],
@@ -55,7 +55,7 @@
 ]
 ],
 "site": "https://www.alanyapostatv.com/",
-"son": 1798092042
+"son": 1798120229
 },
 "AnadoluAgency.tr": {
 "linkler": [],
@@ -135,7 +135,7 @@
 ]
 ],
 "site": "https://www.cine5tv.com/",
-"son": 1798092042
+"son": 1798120229
 },
 "CocukSmart.tr": {
 "linkler": [],
@@ -200,7 +200,7 @@
 ]
 ],
 "site": "https://www.elmas67.com/",
-"son": 1798092042
+"son": 1798120229
 },
 "ErzurumWebTV.tr": {
 "linkler": [],
@@ -410,7 +410,7 @@
 ]
 ],
 "site": "https://www.gzt.com/",
-"son": 1798092042
+"son": 1798120229
 },
 "GaziantepOlayTV.tr": {
 "linkler": [],
@@ -475,7 +475,7 @@
 ]
 ],
 "site": "http://kanal3.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "Kanal33.tr": {
 "linkler": [],
@@ -523,7 +523,7 @@
 ]
 ],
 "site": "https://www.kanal7.com/",
-"son": 1798092042
+"son": 1798120229
 },
 "KanalB.tr": {
 "linkler": [
@@ -533,7 +533,7 @@
 ]
 ],
 "site": "http://www.kanalb.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "KanalS.tr": {
 "linkler": [],
@@ -546,14 +546,9 @@
 "son": 1797939460
 },
 "KanalUrfa.tr": {
-"linkler": [
-[
-"https://edge.taksimbilisim.com/kanalurfa/bant1/playlist.m3u8",
-"https://player.taksimbilisim.com/kanalurfa"
-]
-],
+"linkler": [],
 "site": "https://kanalurfa.com/",
-"son": 1798092042
+"son": 1798120229
 },
 "KanalZ.tr": {
 "linkler": [],
@@ -573,7 +568,7 @@
 ]
 ],
 "site": "http://www.kontv.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "KoyTV.tr": {
 "linkler": [],
@@ -598,7 +593,7 @@
 ]
 ],
 "site": "https://www.kudustv.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "LiderHaber.tr": {
 "linkler": [],
@@ -713,7 +708,7 @@
 ]
 ],
 "site": "http://www.onmedya.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "OncuTV.tr": {
 "linkler": [],
@@ -763,12 +758,12 @@
 "ShowMax.tr": {
 "linkler": [
 [
-"https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798099244&st=P3XUSsTTCe9-8Co_xsDRTQ&tv=1",
+"https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798127431&st=ChwrDGZkKwvwIIW10f115w&tv=1",
 "http://www.showmax.com.tr/canli-yayin"
 ]
 ],
 "site": "http://www.showmax.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "Sinema1001.tr": {
 "linkler": [],
@@ -853,7 +848,7 @@
 ]
 ],
 "site": "https://www.tgrt.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "TGRTBelgesel.tr": {
 "linkler": [],
@@ -868,12 +863,12 @@
 "TLC.tr": {
 "linkler": [
 [
-"https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=amwydEhwVE5MRzFZOUpHSWFQYyt0MGhsOGc1TStFYm9jUUVtUmw5OFNGbz0=",
+"https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=aUhYODV6NkdaekhZRythMFU0Y1QyVHEvaXhDTnA0QnlXYmFQd0kzY2N6WT0=",
 "https://www.tlctv.com.tr/canli-izle"
 ]
 ],
 "site": "https://www.tlctv.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "TMB.tr": {
 "linkler": [],
@@ -898,7 +893,7 @@
 ]
 ],
 "site": "http://www.trtcocuk.net.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "TRTTurkPlus8.tr": {
 "linkler": [],
@@ -938,7 +933,7 @@
 ]
 ],
 "site": "https://www.tvnet.com.tr/",
-"son": 1798092042
+"son": 1798120229
 },
 "TYTTurk.tr": {
 "linkler": [],
@@ -961,7 +956,7 @@
 ]
 ],
 "site": "https://www.tabii.com/tr/watch/live/tabiispor6",
-"son": 1798092042
+"son": 1798120229
 },
 "TarihTV.tr": {
 "linkler": [],
@@ -1085,6 +1080,6 @@
 ]
 ],
 "site": "https://www.tv2.com.tr/",
-"son": 1798092042
+"son": 1798120229
 }
 }
