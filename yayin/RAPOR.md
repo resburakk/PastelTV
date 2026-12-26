@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 26.12.2026 01:52 (Türkiye)
+Son çalışma: 26.12.2026 08:50 (Türkiye)
 
-**175 kanal yayınlandı.**
+**173 kanal yayınlandı.**
 
-- Çalışan yayın: 177
+- Çalışan yayın: 175
 - Telefonda denenecek (bölge engeli olabilir): 20
-- Ölü yayın: 10
+- Ölü yayın: 12
 
 ## Kaynaklar
 - **iptv-org**: 176 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
 - **Kanal siteleri (otomatik keşif)**: 27 yayın, listede olmayan 194 kanal, 20 site tarandı
 
-Yeni gelen: Tele 1, Halab Today TV
+Yeni gelen: -
 
-Çıkan: -
+Çıkan: Meltem TV, TMB
