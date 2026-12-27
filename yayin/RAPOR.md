@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 27.12.2026 08:42 (Türkiye)
+Son çalışma: 27.12.2026 16:13 (Türkiye)
 
-**177 kanal yayınlandı.**
+**178 kanal yayınlandı.**
 
-- Çalışan yayın: 180
-- Telefonda denenecek (bölge engeli olabilir): 20
-- Ölü yayın: 14
+- Çalışan yayın: 176
+- Telefonda denenecek (bölge engeli olabilir): 25
+- Ölü yayın: 11
 
 ## Kaynaklar
-- **iptv-org**: 178 yayın, tamam
+- **iptv-org**: 179 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
-- **Kanal siteleri (otomatik keşif)**: 32 yayın, listede olmayan 192 kanal, 23 site tarandı
+- **Kanal siteleri (otomatik keşif)**: 29 yayın, listede olmayan 191 kanal, 25 site tarandı
 
-Yeni gelen: Cosmo EN, Kardelen TV, Koza TV, Meltem TV, Tele 1
+Yeni gelen: Uskudar Universitesi Televizyonu 1, UU TV 1, UU TV 2
 
-Çıkan: -
+Çıkan: Cosmo EN, Kardelen TV
