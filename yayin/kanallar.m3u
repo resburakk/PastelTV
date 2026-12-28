@@ -6,8 +6,6 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="alrafidaintv" tvg-logo="https://i.imgur.com/rjXDCN5.png" group-title="Dini",Al-Rafidain TV
 https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
-#EXTINF:-1 tvg-id="alzahratvturkic" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Dini",Al-Zahra TV Turkic
-https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="diyanettv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Dini",Diyanet TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="diyartv" tvg-logo="https://i.imgur.com/qWkHjRA.png" group-title="Dini",Diyar TV
@@ -46,7 +44,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-id="showmax" tvg-logo="https://i.imgur.com/456FWA7.png" group-title="Eğlence",Show Max
 #EXTVLCOPT:http-referrer=http://www.showmax.com.tr/canli-yayin
-https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798416886&st=woRfoYykM_xnOhwSf7t9VQ&tv=1
+https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798446374&st=-dyd1PIwmQfo9pBVdpKvNw&tv=1
 #EXTINF:-1 tvg-id="grandcinema" tvg-logo="" group-title="Film",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="sabantv" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" group-title="Film",Saban TV
@@ -364,7 +362,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/d
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="tlc" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Yaşam",TLC
 #EXTVLCOPT:http-referrer=https://www.tlctv.com.tr/canli-izle
-https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=TUo3eE0rUEg3WHo0c3Jhd2xsaDFXSjBJSUpWbU9qZWRtbEN2ZHdZRmdxUT0=
+https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=TVlzcUhic2E3UmxsUi9NRHQ5R2g1MzRRdytYcU1TNjBCRDRTc3dRU1pBRT0=
 #EXTINF:-1 tvg-id="minikacocuk" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="Çocuk",Minika Cocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="minikago" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Çocuk",Minika Go
