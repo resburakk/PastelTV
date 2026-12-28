@@ -44,7 +44,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-id="showmax" tvg-logo="https://i.imgur.com/456FWA7.png" group-title="Eğlence",Show Max
 #EXTVLCOPT:http-referrer=http://www.showmax.com.tr/canli-yayin
-https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798446374&st=-dyd1PIwmQfo9pBVdpKvNw&tv=1
+https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798504028&st=MQ_eu5Ce6VYf1YmummLH3Q&tv=1
 #EXTINF:-1 tvg-id="grandcinema" tvg-logo="" group-title="Film",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="sabantv" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" group-title="Film",Saban TV
@@ -63,6 +63,9 @@ https://postatv.cdn-yayin.tr/postatv/index.m3u8
 https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="anadolunettv" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Genel",Anadolu Net TV
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-id="asftv" tvg-logo="https://asftv.com.tr/config/api/file.php?path=uploads%2Fbiz-logo-20260926213839-7535.png" group-title="Genel",ASF TV
+#EXTVLCOPT:http-referrer=https://asftv.com.tr/
+https://asftv.com.tr/canliyayin.m3u8
 #EXTINF:-1 tvg-id="atv" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Genel",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 tvg-id="atvalanya" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="Genel",ATV Alanya
@@ -143,7 +146,7 @@ https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="kontv" tvg-logo="https://i.imgur.com/ex67TP8.png" group-title="Genel",Kon TV
 #EXTVLCOPT:http-referrer=https://kontv.tr/canli.html
-https://canli.kontv.com.tr/live/kontv.m3u8
+https://canli2.kontv.com.tr/live/kontv.m3u8
 #EXTINF:-1 tvg-id="konyaolaytv" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Genel",Konya Olay TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
 #EXTINF:-1 tvg-id="kozatv" tvg-logo="https://i.imgur.com/jeFTUGp.png" group-title="Genel",Koza TV
@@ -278,7 +281,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c05
 #EXTINF:-1 tvg-id="haberglobal" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="Haber",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="haber61tv" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Haber",Haber61 TV
-https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-id="haberturktv" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Haber",Haberturk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1 tvg-id="halabtodaytv" tvg-logo="https://i.imgur.com/fY8UKs7.png" group-title="Haber",Halab Today TV
@@ -360,9 +363,6 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 tvg-id="fortunatv" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="Yaşam",Fortuna TV
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="tlc" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Yaşam",TLC
-#EXTVLCOPT:http-referrer=https://www.tlctv.com.tr/canli-izle
-https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=TVlzcUhic2E3UmxsUi9NRHQ5R2g1MzRRdytYcU1TNjBCRDRTc3dRU1pBRT0=
 #EXTINF:-1 tvg-id="minikacocuk" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="Çocuk",Minika Cocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="minikago" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Çocuk",Minika Go
