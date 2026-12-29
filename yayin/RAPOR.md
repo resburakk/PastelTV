@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 29.12.2026 10:03 (Türkiye)
+Son çalışma: 29.12.2026 22:56 (Türkiye)
 
 **178 kanal yayınlandı.**
 
-- Çalışan yayın: 177
-- Telefonda denenecek (bölge engeli olabilir): 24
-- Ölü yayın: 12
+- Çalışan yayın: 174
+- Telefonda denenecek (bölge engeli olabilir): 26
+- Ölü yayın: 13
 
 ## Kaynaklar
 - **iptv-org**: 179 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
-- **Kanal siteleri (otomatik keşif)**: 30 yayın, listede olmayan 191 kanal, 23 site tarandı
+- **Kanal siteleri (otomatik keşif)**: 30 yayın, listede olmayan 191 kanal, 22 site tarandı
 
-Yeni gelen: Al Zahra TV Turkish
+Yeni gelen: -
 
-Çıkan: ASF TV
+Çıkan: -
