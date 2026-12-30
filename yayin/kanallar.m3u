@@ -46,7 +46,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-id="showmax" tvg-logo="https://i.imgur.com/456FWA7.png" group-title="Eğlence",Show Max
 #EXTVLCOPT:http-referrer=http://www.showmax.com.tr/canli-yayin
-https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798618865&st=RL0cGc5roYfOQ7jYjVrk6g&tv=1
+https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798666181&st=C3GgV3HlKzp1FbjwVrup7Q&tv=1
 #EXTINF:-1 tvg-id="grandcinema" tvg-logo="" group-title="Film",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="sabantv" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" group-title="Film",Saban TV
@@ -122,7 +122,7 @@ https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 #EXTINF:-1 tvg-id="kanalavrupa" tvg-logo="https://i.imgur.com/bIGk6RN.png" group-title="Genel",Kanal Avrupa
 #EXTVLCOPT:http-referrer=https://www.kanal7.com/canli-yayin-iframe.php
-https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 tvg-id="kanalb" tvg-logo="https://i.imgur.com/bUsbxTQ.png" group-title="Genel",Kanal B
 #EXTVLCOPT:http-referrer=https://www.kanalb.com.tr/
 https://canli.kanalb.tr/hls/kanalb/index.m3u8
@@ -278,11 +278,11 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c05
 #EXTINF:-1 tvg-id="haberglobal" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="Haber",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="haber61tv" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Haber",Haber61 TV
-https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
+https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="haberturktv" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Haber",Haberturk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1 tvg-id="halabtodaytv" tvg-logo="https://i.imgur.com/fY8UKs7.png" group-title="Haber",Halab Today TV
-#EXTVLCOPT:http-referrer=https://halabtodaytv.net/livestreaming
+#EXTVLCOPT:http-referrer=https://halabtodaytv.net/
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="halktv" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Haber",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
@@ -348,8 +348,6 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="tabiispor6" tvg-logo="https://cms-tabii-public-image.tabii.com/int/w300/43020.jpeg" group-title="Spor",Tabii Spor 6
 #EXTVLCOPT:http-referrer=https://www.tabii.com/tr/watch/live/tabiispor6?trackId=404666
 https://kL9mR2vXw7nQ5pY1sH4tJ3gB6.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="tjktv" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Spor",TJK TV
-https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="tjktv2" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Spor",TJK TV 2
 https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 #EXTINF:-1 tvg-id="trtspor" tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Spor",TRT Spor
