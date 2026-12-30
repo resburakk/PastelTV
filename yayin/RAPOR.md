@@ -1,12 +1,12 @@
 # Robot raporu
 
-Son çalışma: 29.12.2026 22:56 (Türkiye)
+Son çalışma: 30.12.2026 09:21 (Türkiye)
 
-**178 kanal yayınlandı.**
+**177 kanal yayınlandı.**
 
-- Çalışan yayın: 174
-- Telefonda denenecek (bölge engeli olabilir): 26
-- Ölü yayın: 13
+- Çalışan yayın: 178
+- Telefonda denenecek (bölge engeli olabilir): 23
+- Ölü yayın: 12
 
 ## Kaynaklar
 - **iptv-org**: 179 yayın, tamam
@@ -15,4 +15,4 @@ Son çalışma: 29.12.2026 22:56 (Türkiye)
 
 Yeni gelen: -
 
-Çıkan: -
+Çıkan: Tele 1
