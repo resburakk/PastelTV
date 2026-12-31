@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 30.12.2026 22:29 (Türkiye)
+Son çalışma: 31.12.2026 09:16 (Türkiye)
 
-**176 kanal yayınlandı.**
+**178 kanal yayınlandı.**
 
-- Çalışan yayın: 174
-- Telefonda denenecek (bölge engeli olabilir): 26
-- Ölü yayın: 13
+- Çalışan yayın: 177
+- Telefonda denenecek (bölge engeli olabilir): 25
+- Ölü yayın: 11
 
 ## Kaynaklar
 - **iptv-org**: 179 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
-- **Kanal siteleri (otomatik keşif)**: 30 yayın, listede olmayan 191 kanal, 25 site tarandı
+- **Kanal siteleri (otomatik keşif)**: 30 yayın, listede olmayan 191 kanal, 22 site tarandı
 
-Yeni gelen: -
+Yeni gelen: Semerkand TV, TJK TV
 
-Çıkan: TJK TV
+Çıkan: -
