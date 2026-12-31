@@ -1,18 +1,18 @@
 # Robot raporu
 
-Son çalışma: 31.12.2026 17:41 (Türkiye)
+Son çalışma: 01.01.2027 02:35 (Türkiye)
 
 **178 kanal yayınlandı.**
 
-- Çalışan yayın: 178
-- Telefonda denenecek (bölge engeli olabilir): 24
-- Ölü yayın: 11
+- Çalışan yayın: 179
+- Telefonda denenecek (bölge engeli olabilir): 21
+- Ölü yayın: 13
 
 ## Kaynaklar
 - **iptv-org**: 179 yayın, tamam
 - **Free-TV**: 4 yayın, tamam
-- **Kanal siteleri (otomatik keşif)**: 30 yayın, listede olmayan 191 kanal, 22 site tarandı
+- **Kanal siteleri (otomatik keşif)**: 30 yayın, listede olmayan 191 kanal, 187 site tarandı
 
-Yeni gelen: Aras TV
+Yeni gelen: -
 
-Çıkan: Meltem TV
+Çıkan: -
