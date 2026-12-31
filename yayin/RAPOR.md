@@ -1,11 +1,11 @@
 # Robot raporu
 
-Son çalışma: 31.12.2026 09:16 (Türkiye)
+Son çalışma: 31.12.2026 17:41 (Türkiye)
 
 **178 kanal yayınlandı.**
 
-- Çalışan yayın: 177
-- Telefonda denenecek (bölge engeli olabilir): 25
+- Çalışan yayın: 178
+- Telefonda denenecek (bölge engeli olabilir): 24
 - Ölü yayın: 11
 
 ## Kaynaklar
@@ -13,6 +13,6 @@ Son çalışma: 31.12.2026 09:16 (Türkiye)
 - **Free-TV**: 4 yayın, tamam
 - **Kanal siteleri (otomatik keşif)**: 30 yayın, listede olmayan 191 kanal, 22 site tarandı
 
-Yeni gelen: Semerkand TV, TJK TV
+Yeni gelen: Aras TV
 
-Çıkan: -
+Çıkan: Meltem TV
