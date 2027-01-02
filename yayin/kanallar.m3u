@@ -2,6 +2,10 @@
 #EXTINF:-1 tvg-id="gzt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png" group-title="Belgesel",GZT
 #EXTVLCOPT:http-referrer=https://www.gzt.com/canli-yayin
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
+#EXTINF:-1 tvg-id="nationalgeographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Belgesel",National Geographic
+https://one.st23.lol/hls/natgeo/index.m3u8
+#EXTINF:-1 tvg-id="nationalgeographicwild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Belgesel",National Geographic Wild
+https://one.st23.lol/hls/natgeowild/index.m3u8
 #EXTINF:-1 tvg-id="trtbelgesel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="alzahratvturkish" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Dini",Al Zahra TV Turkish
@@ -32,6 +36,8 @@ https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="4utv" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="Eğlence",4U TV
 https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="discoverychannel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Eğlence",Discovery Channel
+https://one.st23.lol/hls/discovery/index.m3u8
 #EXTINF:-1 tvg-id="edessatv" tvg-logo="https://i.imgur.com/rhU6j9I.png" group-title="Eğlence",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="eurostar" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Eğlence",EuroStar
@@ -46,7 +52,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-id="showmax" tvg-logo="https://i.imgur.com/456FWA7.png" group-title="Eğlence",Show Max
 #EXTVLCOPT:http-referrer=http://www.showmax.com.tr/canli-yayin
-https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798840222&st=swT4IzDRh775IW0a9EI4Fg&tv=1
+https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1798877272&st=Eh1CuF_dR13QB3zjEtIotA&tv=1
 #EXTINF:-1 tvg-id="grandcinema" tvg-logo="" group-title="Film",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="sabantv" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" group-title="Film",Saban TV
@@ -145,9 +151,6 @@ https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="kocaelitv" tvg-logo="https://i.imgur.com/LeTP4zq.png" group-title="Genel",Kocaeli TV
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="kontv" tvg-logo="https://i.imgur.com/ex67TP8.png" group-title="Genel",Kon TV
-#EXTVLCOPT:http-referrer=https://kontv.tr/canli.html
-https://canli2.kontv.com.tr/live/kontv.m3u8
 #EXTINF:-1 tvg-id="konyaolaytv" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Genel",Konya Olay TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
 #EXTINF:-1 tvg-id="kozatv" tvg-logo="https://i.imgur.com/jeFTUGp.png" group-title="Genel",Koza TV
@@ -282,11 +285,11 @@ https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="haberglobal" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="Haber",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="haber61tv" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Haber",Haber61 TV
-https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-id="haberturktv" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Haber",Haberturk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1 tvg-id="halabtodaytv" tvg-logo="https://i.imgur.com/fY8UKs7.png" group-title="Haber",Halab Today TV
-#EXTVLCOPT:http-referrer=https://halabtodaytv.net/
+#EXTVLCOPT:http-referrer=https://halabtodaytv.net/livestreaming
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="halktv" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Haber",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
